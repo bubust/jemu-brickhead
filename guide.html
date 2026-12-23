@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>老屋翻修教學｜施工前・施工中・完工後｜積木磚頭</title>
+<meta name="description" content="積木磚頭整理的老屋翻修教學：施工前的需求、屋況、預算與報價，施工中的拆除、水電、鋁窗、防水、泥作與工序，完工後的驗收、保固與保養，一次看懂翻修全流程。">
+<link rel="canonical" href="https://bubust.github.io/jemu-brickhead/guide.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="老屋翻修教學｜從規劃到交屋｜積木磚頭">
+<meta property="og:description" content="施工前・施工中・完工後，老屋翻修每個階段該注意什麼。">
+<meta property="og:url" content="https://bubust.github.io/jemu-brickhead/guide.html">
+<meta property="og:image" content="https://bubust.github.io/jemu-brickhead/img/p/46549fc64d1a1515.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f2ee;--paper:#fbfaf7;--ink:#1a1714;--sub:#6b5f55;--mute:#8a7e74;--gold:#b5925a;--line:rgba(26,23,20,.1);--dark:#1a1714;}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--ink);font-family:'Noto Sans TC',sans-serif;font-weight:300;line-height:1.85;-webkit-font-smoothing:antialiased;}
+a{color:inherit;text-decoration:none;}
+img{display:block;max-width:100%;}
+button{font:inherit;background:none;border:none;cursor:pointer;color:inherit;}
+
+/* TOP BAR */
+#top{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 5%;background:rgba(244,242,238,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
+.brand{font-family:'Noto Serif TC',serif;font-size:1.25rem;letter-spacing:.14em;}
+.brand em{font-style:normal;color:var(--gold);}
+.top-links{display:flex;gap:22px;font-size:.8rem;letter-spacing:.14em;color:var(--sub);}
+.top-links a:hover{color:var(--gold);}
+
+/* HERO */
+#ghero{position:relative;min-height:56vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#2a2420;}
+#ghero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.45);}
+#ghero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,16,12,.75),rgba(20,16,12,0) 70%);}
+.ghero-in{z-index:1;}
+.ghero-in{position:relative;padding:0 5% 48px;max-width:900px;}
+.g-en{font-family:'Cormorant Garamond',serif;letter-spacing:.45em;font-size:.82rem;color:#e2c896;text-transform:uppercase;margin-bottom:12px;}
+.g-h1{font-family:'Noto Serif TC',serif;font-weight:500;font-size:clamp(1.9rem,5vw,3.2rem);letter-spacing:.12em;line-height:1.35;}
+.g-lead{margin-top:14px;font-size:.95rem;color:rgba(255,255,255,.82);max-width:620px;}
+
+/* PHASE NAV */
+#phase-nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:var(--dark);}
+.pn{padding:22px 16px;text-align:center;color:rgba(242,237,228,.6);border-right:1px solid rgba(255,255,255,.08);transition:.2s;}
+.pn:last-child{border-right:none;}
+.pn:hover{background:rgba(255,255,255,.04);color:#f2ede4;}
+.pn-n{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--gold);line-height:1;}
+.pn-t{font-family:'Noto Serif TC',serif;font-size:1rem;letter-spacing:.2em;margin-top:6px;color:#f2ede4;}
+.pn-s{font-size:.7rem;letter-spacing:.12em;margin-top:4px;}
+
+/* PHASE */
+.phase{padding:72px 5% 64px;max-width:1240px;margin:0 auto;}
+.ph-head{display:flex;gap:22px;align-items:flex-end;margin-bottom:34px;border-bottom:1px solid var(--line);padding-bottom:20px;}
+.ph-num{font-family:'Cormorant Garamond',serif;font-size:4.2rem;line-height:.85;color:var(--gold);font-weight:300;}
+.ph-en{font-family:'Cormorant Garamond',serif;letter-spacing:.4em;font-size:.74rem;color:var(--gold);text-transform:uppercase;}
+.ph-zh{font-family:'Noto Serif TC',serif;font-size:clamp(1.4rem,3vw,2rem);letter-spacing:.14em;font-weight:500;}
+.ph-desc{color:var(--sub);font-size:.9rem;margin-top:2px;}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.card{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;text-align:left;transition:transform .25s,box-shadow .25s;overflow:hidden;}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(26,23,20,.09);}
+.c-img{aspect-ratio:4/3;overflow:hidden;background:#2a2420;position:relative;}
+.c-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s;}
+.card:hover .c-img img{transform:scale(1.05);}
+.c-icon{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#231f1b,#3a3129);}
+.c-icon svg{width:64px;height:64px;stroke:var(--gold);fill:none;stroke-width:1.3;}
+.c-step{position:absolute;top:10px;left:10px;background:rgba(26,23,20,.72);color:#e2c896;font-family:'Cormorant Garamond',serif;font-size:.85rem;padding:2px 10px;letter-spacing:.1em;}
+.c-icon{position:relative;}
+.c-body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column;}
+.c-t{font-family:'Noto Serif TC',serif;font-size:1.08rem;letter-spacing:.08em;font-weight:500;}
+.c-d{font-size:.82rem;color:var(--sub);margin-top:6px;flex:1;line-height:1.75;}
+.c-more{margin-top:12px;font-size:.72rem;letter-spacing:.2em;color:var(--gold);}
+
+/* READER */
+#reader{position:fixed;inset:0;z-index:100;background:rgba(14,11,8,.55);display:none;justify-content:flex-end;}
+#reader.on{display:flex;}
+#rd-panel{width:min(760px,100%);height:100%;background:var(--paper);overflow-y:auto;animation:slideIn .28s ease;-webkit-overflow-scrolling:touch;}
+@keyframes slideIn{from{transform:translateX(40px);opacity:0;}to{transform:none;opacity:1;}}
+#rd-bar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:rgba(251,250,247,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+#rd-crumb{font-size:.72rem;letter-spacing:.2em;color:var(--gold);}
+#rd-close{width:36px;height:36px;border-radius:50%;background:rgba(26,23,20,.06);font-size:1rem;}
+#rd-close:hover{background:var(--gold);color:#fff;}
+#rd-body{padding:0 0 40px;}
+#rd-nav{display:flex;gap:10px;padding:0 28px 34px;}
+#rd-nav button{flex:1;border:1px solid var(--line);padding:12px 14px;text-align:left;font-size:.8rem;color:var(--sub);background:#fff;}
+#rd-nav button:hover{border-color:var(--gold);color:var(--ink);}
+#rd-nav button span{display:block;font-size:.66rem;letter-spacing:.2em;color:var(--gold);}
+#rd-nav button.next{text-align:right;}
+#rd-nav button[disabled]{visibility:hidden;}
+
+/* ARTICLE */
+.topics{display:none;}
+.art-hero{aspect-ratio:16/9;overflow:hidden;background:#2a2420;}
+.art-hero img{width:100%;height:100%;object-fit:cover;}
+.art-in{padding:26px 28px 10px;}
+.art-k{font-size:.7rem;letter-spacing:.3em;color:var(--gold);}
+.art h2{font-family:'Noto Serif TC',serif;font-size:1.6rem;letter-spacing:.1em;font-weight:500;margin:6px 0 12px;line-height:1.45;}
+.art .lead{font-size:.98rem;color:var(--sub);border-left:2px solid var(--gold);padding-left:14px;margin-bottom:22px;}
+.art h3{font-family:'Noto Serif TC',serif;font-size:1.08rem;font-weight:500;letter-spacing:.08em;margin:26px 0 10px;display:flex;align-items:center;gap:10px;}
+.art h3::before{content:'';width:18px;height:1px;background:var(--gold);}
+.art p{font-size:.93rem;margin:8px 0;}
+.art ul,.art ol{padding-left:1.3em;margin:8px 0;}
+.art li{font-size:.92rem;margin:6px 0;}
+.art li b,.art p b{font-weight:500;color:var(--ink);}
+.art table{width:100%;border-collapse:collapse;font-size:.85rem;margin:10px 0;}
+.art th,.art td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top;}
+.art th{font-weight:500;background:rgba(181,146,90,.08);white-space:nowrap;}
+.tbl{overflow-x:auto;}
+.warn{background:#fbf1e6;border:1px solid rgba(181,146,90,.35);padding:14px 16px;margin:18px 0;}
+.warn b.t{display:block;font-weight:500;color:#9a6b2e;letter-spacing:.1em;margin-bottom:4px;font-size:.85rem;}
+.tip{background:#1f1b17;color:#efe8dc;padding:16px 18px;margin:18px 0;}
+.tip b.t{display:block;color:#e2c896;letter-spacing:.14em;font-weight:500;margin-bottom:4px;font-size:.85rem;}
+.tip li,.tip p{color:#e6dfd3;}
+.src{font-size:.75rem;color:var(--mute);border-top:1px solid var(--line);margin-top:26px;padding-top:12px;}
+.src a{color:var(--gold);text-decoration:underline;text-underline-offset:2px;}
+.fig{margin:16px 0;}
+.fig img{width:100%;max-height:420px;object-fit:cover;}
+.fig figcaption{font-size:.74rem;color:var(--mute);margin-top:6px;}
+
+/* FOOT */
+#cta{background:var(--dark);color:#f2ede4;text-align:center;padding:64px 5%;}
+#cta h2{font-family:'Noto Serif TC',serif;font-weight:500;letter-spacing:.14em;font-size:1.5rem;}
+#cta p{color:rgba(242,237,228,.6);margin:10px auto 24px;max-width:520px;font-size:.9rem;}
+.btn{display:inline-block;background:var(--gold);color:#fff;padding:12px 30px;letter-spacing:.2em;font-size:.82rem;}
+.btn:hover{background:#c8a86e;}
+#refs{padding:40px 5% 60px;max-width:1240px;margin:0 auto;font-size:.8rem;color:var(--mute);}
+#refs h3{font-family:'Noto Serif TC',serif;font-weight:500;color:var(--ink);letter-spacing:.12em;font-size:.95rem;margin-bottom:8px;}
+#refs li{margin:4px 0 4px 1.2em;}
+#refs a{color:var(--gold);}
+
+@media(max-width:960px){.cards{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:640px){
+  .top-links a.hide-m{display:none;}
+  .top-links{gap:14px;}
+  #ghero{min-height:46vh;}
+  .ghero-in{padding-bottom:32px;}
+  .pn{padding:14px 6px;}
+  .pn-n{font-size:1.5rem;}
+  .pn-t{font-size:.88rem;letter-spacing:.12em;}
+  .pn-s{display:none;}
+  .phase{padding:44px 16px 40px;}
+  .ph-head{gap:14px;margin-bottom:20px;padding-bottom:14px;}
+  .ph-num{font-size:3rem;}
+  .cards{grid-template-columns:1fr;gap:12px;}
+  .card{flex-direction:row;}
+  .ph-head{align-items:center;}
+  .c-img,.c-icon{aspect-ratio:auto;width:108px;min-height:108px;flex-shrink:0;align-self:stretch;}
+  .c-img img{position:absolute;inset:0;}
+  .c-icon svg{width:40px;height:40px;}
+  .c-step{top:6px;left:6px;font-size:.72rem;padding:1px 7px;}
+  .c-body{padding:12px 14px;}
+  .c-t{font-size:.98rem;}
+  .c-d{font-size:.78rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
+  .c-more{display:none;}
+  .art-in{padding:20px 18px 6px;}
+  .art h2{font-size:1.35rem;}
+  #rd-nav{padding:0 18px 28px;}
+  #refs{padding:32px 16px 48px;}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <a class="brand" href="./">積木<em>磚頭</em></a>
+  <nav class="top-links">
+    <a href="./#design" class="hide-m">作品集</a>
+    <a href="#before">施工前</a>
+    <a href="#during">施工中</a>
+    <a href="#after">完工後</a>
+  </nav>
+</header>
+
+<div id="ghero">
+  <img src="img/p/46549fc64d1a1515.webp" alt="積木磚頭梓官透天翻修完工外觀">
+  <div class="ghero-in">
+    <div class="g-en">Renovation Guide</div>
+    <h1 class="g-h1">老屋翻修教學<br>從規劃到交屋</h1>
+    <p class="g-lead">翻修最怕「做了才知道」。我們把一間房子從評估、施工到交屋會遇到的關鍵，分成施工前、施工中、完工後三個階段，點開每一篇就能看到重點、常見錯誤與檢查方法。</p>
+  </div>
+</div>
+
+<nav id="phase-nav">
+  <a class="pn" href="#before"><div class="pn-n">01</div><div class="pn-t">施工前</div><div class="pn-s">需求・屋況・預算・報價</div></a>
+  <a class="pn" href="#during"><div class="pn-n">02</div><div class="pn-t">施工中</div><div class="pn-s">拆除・水電・防水・泥作</div></a>
+  <a class="pn" href="#after"><div class="pn-n">03</div><div class="pn-t">完工後</div><div class="pn-s">驗收・保固・保養</div></a>
+</nav>
+
+<!-- ═════════ PHASE 1 ═════════ -->
+<section class="phase" id="before">
+  <div class="ph-head">
+    <div class="ph-num">01</div>
+    <div><div class="ph-en">Before</div><div class="ph-zh">施工前｜規劃與評估</div><div class="ph-desc">這個階段花的時間，會在施工中省回來。</div></div>
+  </div>
+  <div class="cards" data-phase="before"></div>
+</section>
+
+<!-- ═════════ PHASE 2 ═════════ -->
+<section class="phase" id="during" style="background:var(--paper);max-width:none;">
+  <div style="max-width:1240px;margin:0 auto;">
+  <div class="ph-head">
+    <div class="ph-num">02</div>
+    <div><div class="ph-en">During</div><div class="ph-zh">施工中｜工序與工法</div><div class="ph-desc">濕的先做、藏的先做、髒的先做。</div></div>
+  </div>
+  <div class="cards" data-phase="during"></div>
+  </div>
+</section>
+
+<!-- ═════════ PHASE 3 ═════════ -->
+<section class="phase" id="after">
+  <div class="ph-head">
+    <div class="ph-num">03</div>
+    <div><div class="ph-en">After</div><div class="ph-zh">完工後｜驗收與保養</div><div class="ph-desc">尾款之前要驗清楚，入住之後要看得懂。</div></div>
+  </div>
+  <div class="cards" data-phase="after"></div>
+</section>
+
+<section id="cta">
+  <h2>想知道你家的房子適合怎麼翻？</h2>
+  <p>每間老屋的結構、管線與漏水狀況都不一樣。歡迎找我們到現場看，先評估再估價。</p>
+  <a class="btn" href="./#contact">聯絡積木磚頭</a>
+</section>
+
+<section id="refs">
+  <h3>參考資料</h3>
+  <p>本教學參考下列公開文章重新整理、改寫，並搭配積木磚頭自己的施工照片。文中數字多為業界常見參考值，實際做法、費用與年限仍以現場評估與合約為準。完整內容請看原文：</p>
+  <ul>
+    <li><a href="https://engineeringlifetw.com/category/home-knowledge/house-repairing/" target="_blank" rel="noopener">工程先生的現場實戰筆記｜房屋修繕</a></li>
+    <li><a href="https://www.openworld.tv/blog/" target="_blank" rel="noopener">OPEN Design 裝修知識庫</a></li>
+    <li><a href="https://yuanchyuanltd.com/journal/" target="_blank" rel="noopener">原泉裝修筆記｜裝修入門指南</a></li>
+  </ul>
+</section>
+
+<!-- READER -->
+<div id="reader" onclick="if(event.target===this)closeTopic()">
+  <div id="rd-panel">
+    <div id="rd-bar"><span id="rd-crumb"></span><button id="rd-close" onclick="closeTopic()" aria-label="關閉">✕</button></div>
+    <div id="rd-body"></div>
+    <div id="rd-nav"><button class="prev" onclick="stepTopic(-1)"><span>上一篇</span><b></b></button><button class="next" onclick="stepTopic(1)"><span>下一篇</span><b></b></button></div>
+  </div>
+</div>
+
+<!-- ═════════ TOPICS（文章內容）═════════ -->
+<div class="topics">
+
+<!-- ── 施工前 ── -->
+<article class="art" id="needs" data-phase="before" data-img="img/p/eb9942f0678bca9c.webp" data-sum="先寫下全家最不方便的三件事，再談格局與風格。">
+  <div class="art-k">施工前 ・ 01</div>
+  <h2>需求盤點：先把一天過一遍</h2>
+  <p class="lead">翻修的第一步不是挑風格，而是弄清楚你們在家裡怎麼生活。照片能說明喜歡的感覺，卻回答不了「電夠不夠用、浴室早上會不會塞車」。</p>
+  <h3>先做這三件事</h3>
+  <ol>
+    <li><b>每個家人說出最不方便的三件事</b>：早上搶浴室、沒地方放吸塵器、餐桌兼工作桌燈太暗……越具體越好。</li>
+    <li><b>寫成「誰、什麼時候、同時做什麼」</b>：「晚上兩人在餐桌用筆電，還需要一盞不刺眼的燈」比「我要很多插座」有用得多。</li>
+    <li><b>列出設備清單</b>：電磁爐、烤箱、洗碗機、烘衣機、冷氣台數……附上型號或功率，水電師傅才能算迴路和電量。</li>
+  </ol>
+  <h3>需求會變成哪些工程問題</h3>
+  <div class="tbl"><table>
+    <tr><th>生活需求</th><th>工程端要確認的事</th></tr>
+    <tr><td>廚房電器同時使用</td><td>總電量、電箱容量、是否需要專用迴路（插座多不等於電夠）</td></tr>
+    <tr><td>早上不用排浴室</td><td>熱水器容量、給排水位置、乾濕分離</td></tr>
+    <tr><td>收納夠用</td><td>櫃體尺寸、樓梯下或天花的可用空間</td></tr>
+    <tr><td>長輩同住</td><td>去除門檻高低差、止滑磚、扶手預埋補強</td></tr>
+  </table></div>
+  <div class="tip"><b class="t">師傅小提醒</b><p>想在牆上掛電視、吊櫃或扶手，請在<b>施工前</b>就說。輕隔間要在封板前加補強，做完才想到，通常就裝不上去了。</p></div>
+  <div class="src">參考：原泉空間整合〈裝修第一件事，不是挑風格〉；工程先生〈鑽牆時如何避開水電管路〉</div>
+</article>
+
+<article class="art" id="survey" data-phase="before" data-img="img/p/f80bd87405b2e1f9.webp" data-sum="哪面牆能拆、漏水從哪來、管線還能不能用，先看清楚。">
+  <div class="art-k">施工前 ・ 02</div>
+  <h2>屋況評估：哪些牆能拆，漏水從哪來</h2>
+  <p class="lead">老屋最大的變數藏在牆裡。施工前先把結構、漏水、管線三件事看清楚，後面的設計和預算才站得住。</p>
+  <h3>一、先判斷牆能不能拆</h3>
+  <ul>
+    <li><b>敲聽看看</b>：RC 混凝土牆聲音沉悶紮實；輕隔間聲音清脆、有彈性。</li>
+    <li><b>看它跟誰連在一起</b>：左右接柱、上方接梁的 RC 牆，多半是結構的一部分，跟梁柱一起抵抗地震的水平力，<b>不能拆</b>。</li>
+    <li><b>台南老街屋要特別小心</b>：很多是磚牆、土埆牆在承重，邏輯跟 RC 大樓不同，拆之前要先找出真正承重的牆。</li>
+    <li><b>一定要開洞時</b>：洞盡量小、開在牆的中段，不要讓剩下的一側變成細細的一條弱點。</li>
+    <li>磚造、木構造或早期 RC 老屋，建議先請結構技師做耐震評估，再決定拆哪裡、哪裡要補強。</li>
+  </ul>
+  <h3>二、漏水先找水源</h3>
+  <ol>
+    <li>關掉全戶進水，看水錶還會不會轉 → 判斷<b>給水管</b>有沒有漏。</li>
+    <li>單獨對排水管灌水 → 判斷<b>排水管</b>。</li>
+    <li>做閉水試驗 → 判斷<b>防水層</b>。</li>
+  </ol>
+  <p>壁癌、踢腳板變色、磁磚縫一直不乾，多半是防水層出問題。水源沒找到就重貼磁磚，幾個月後還是會黑。</p>
+  <h3>三、管線與電箱</h3>
+  <p>老屋常見舊式電箱、沒有漏電斷路器、線路外露或老化。要不要全部更新，應該檢查後在「保留、局部改善、全面更新」三種做法裡比較，不必一律全換，也不要只看外觀就說沒問題。</p>
+  <figure class="fig"><img src="img/p/a2b4db9143a34fae.webp" alt="老屋舊式電箱" loading="lazy"><figcaption>新化老屋的舊電箱：檢查後重新規劃迴路，換上無熔絲開關與漏電斷路器。</figcaption></figure>
+  <div class="warn"><b class="t">常見錯誤</b>「這面牆看起來可以拆」就動手。空間感再重要，也比不上結構安全。</div>
+  <div class="src">參考：工程先生〈老屋翻修－為什麼不要隨便亂打牆〉；OPEN Design〈台南老屋翻新完整解析〉、〈浴室防水要做幾層才夠〉；原泉〈預算應該先留給哪些看不見的工程〉</div>
+</article>
+
+<article class="art" id="budget" data-phase="before" data-icon="budget" data-sum="預算分三層：基本必要、提升體驗、風險預備。">
+  <div class="art-k">施工前 ・ 03</div>
+  <h2>預算怎麼分：先留給看不見的工程</h2>
+  <p class="lead">地板、磁磚、燈具摸得到也比得出來；藏在牆裡的電線、水管、防水，完工後就看不到，卻每天都在用。預算要先顧好這些。</p>
+  <h3>把預算分成三層</h3>
+  <div class="tbl"><table>
+    <tr><th>類別</th><th>目的</th><th>常見項目</th></tr>
+    <tr><td><b>基本必要</b></td><td>安全與基本機能</td><td>電氣安全、給排水、防水、結構修繕</td></tr>
+    <tr><td><b>提升體驗</b></td><td>好看、好住</td><td>照明、收納、材料升級、設備</td></tr>
+    <tr><td><b>風險預備</b></td><td>拆了才知道的狀況</td><td>牆內管線、隱藏漏水、結構損壞</td></tr>
+  </table></div>
+  <p>這三層沒有固定比例。新成屋、中古屋、老屋差很多，同坪數也可能完全不同。老屋的「風險預備」通常要留得比較多。</p>
+  <h3>風險預備金怎麼用才清楚</h3>
+  <p>每一次動用都應該留下：現況照片、原因、替代方案、增加的金額與工期、誰同意、什麼時候同意。這筆錢不是隨便花，而是讓屋主知道錢換到什麼。</p>
+  <h3>為什麼改一個設計，預算會動一大片</h3>
+  <p>圖面上把水槽移個位置很簡單，現場卻可能牽動給排水、電源點位、泥作防水範圍、櫥櫃尺寸和施工順序。所以要設好<b>決策截止點</b>：材料下單、封板、貼磚之前改，成本最低；做完再改，就要算拆除、修復和工期。</p>
+  <div class="tip"><b class="t">師傅小提醒</b><p>同樣是 30 坪老屋，預算差距常常來自牆裡面的東西。先把屋況看清楚，再談風格，比較不會中途被迫刪掉想要的設計。</p></div>
+  <div class="src">參考：原泉〈預算應該先留給哪些看不見的工程？〉</div>
+</article>
+
+<article class="art" id="quote" data-phase="before" data-icon="quote" data-sum="比價前先確認範圍一樣，別只看總價。">
+  <div class="art-k">施工前 ・ 04</div>
+  <h2>報價單怎麼看：比價前先比範圍</h2>
+  <p class="lead">兩張報價都寫「全室水電更新」，內容可能差很多。先確認大家報的是同一件事，價差才有意義。</p>
+  <h3>每一項都要看這七件事</h3>
+  <div class="tbl"><table>
+    <tr><th>項目</th><th>要問清楚</th></tr>
+    <tr><td>工程範圍</td><td>做哪些區域、哪些保留不動</td></tr>
+    <tr><td>材料規格</td><td>品牌、型號、規格，替代品怎麼算</td></tr>
+    <tr><td>數量</td><td>長度、面積、片數，計價單位是什麼</td></tr>
+    <tr><td>施工方式</td><td>工法、保護措施</td></tr>
+    <tr><td>設備責任</td><td>誰提供、誰安裝、誰測試</td></tr>
+    <tr><td>驗收內容</td><td>試水、試壓、電路標示等</td></tr>
+    <tr><td>不包含項目</td><td>哪些不在這次報價裡</td></tr>
+  </table></div>
+  <h3>不要只寫「一式」</h3>
+  <ul>
+    <li><b>防水</b>：底塗幾道、主材幾道、有沒有補強網、上翻多高、含不含閉水試驗。</li>
+    <li><b>磁磚修補</b>：拆幾片或多大範圍、只拆面磚還是連打底一起拆、伸縮縫位置、清運與電梯保護。</li>
+    <li><b>外牆</b>：搭架、舊磚剃除、廢棄物清運有沒有算進去，不要只看磁磚單價。</li>
+    <li><b>鋁窗</b>：含不含舊框拆除、新框安裝、舊料回收；玻璃是 5mm 清玻還是 5+5mm 膠合玻璃，價差不小。</li>
+  </ul>
+  <h3>比價的方法</h3>
+  <p>把不同家的報價整理成同樣的分類：拆除清運、基礎工程、配電、給排水、泥作防水、天花木作、設備安裝、測試清潔。對齊之後，就看得出價差到底差在哪裡。</p>
+  <div class="warn"><b class="t">常見錯誤</b>只挑總價最低的。報價出現「暫估」不一定有問題，重要的是對方說得清楚為什麼暫估、之後怎麼確認。</div>
+  <div class="src">參考：原泉〈看一份報價，怎麼判斷團隊能不能合作？〉；OPEN Design〈磁磚膨拱處理決策指南〉、〈浴室防水要做幾層才夠〉；工程先生〈免拆框氣密窗安裝經驗分享〉、〈2026年最新的外牆修繕補助〉</div>
+</article>
+
+<article class="art" id="contract" data-phase="before" data-icon="contract" data-sum="驗收節點、追加流程、付款方式，簽約前寫進去。">
+  <div class="art-k">施工前 ・ 05</div>
+  <h2>簽約前要說清楚的事</h2>
+  <p class="lead">施工中的爭議，大多是簽約時沒講清楚。把「怎麼驗、怎麼追加、怎麼付款」寫進合約，雙方都安心。</p>
+  <h3>合約要寫進去</h3>
+  <ul>
+    <li><b>驗收節點</b>：拆除後、水電封板前、防水試水後、木作封板前、油漆面漆前，各節點怎麼通知、屋主幾天內來驗。</li>
+    <li><b>缺失改善</b>：改善期限、複驗方式。</li>
+    <li><b>付款</b>：依進度分期，尾款在完工驗收、缺失改善完成後才付。</li>
+    <li><b>保固</b>：各項目保固幾年、從哪一天起算、哪些不保。</li>
+  </ul>
+  <h3>追加工程的六個步驟</h3>
+  <ol>
+    <li>現況紀錄：拍照、量尺寸。</li>
+    <li>說明原因：為什麼要做、不做會怎樣。</li>
+    <li>提出替代方案。</li>
+    <li>估算費用與工期，以及對其他工種的影響。</li>
+    <li><b>書面確認後才施工</b>。</li>
+    <li>完工驗收並存檔。</li>
+  </ol>
+  <h3>統包還是自己發包</h3>
+  <p>自己發包省下的是統包管理費（常見約工程款一到兩成），代價是要自己協調各工班，工期常拉長兩到四成，出問題時沒有人負總責。全屋翻修建議找統包；只換一間浴室、一組窗，自己發包比較合適。</p>
+  <div class="src">參考：原泉〈搬進新家的第一頓晚餐，簽約時要先說清楚什麼？〉、〈預算應該先留給哪些看不見的工程？〉；OPEN Design〈裝潢流程怎麼排？〉、〈裝潢驗收完整指南〉</div>
+</article>
+
+<article class="art" id="schedule" data-phase="before" data-icon="schedule" data-sum="30 坪全室翻修大約要多久、各工種怎麼排。">
+  <div class="art-k">施工前 ・ 06</div>
+  <h2>時程總覽：翻修要多久、怎麼排</h2>
+  <p class="lead">一間 30 坪老屋全室翻修，現場施工常見約 60～90 個工作天；從開始討論到搬進去，常常要 4～8 個月。</p>
+  <h3>各階段參考天數（30 坪住宅）</h3>
+  <div class="tbl"><table>
+    <tr><th>階段</th><th>參考天數</th></tr>
+    <tr><td>需求與丈量</td><td>7～14 天</td></tr>
+    <tr><td>設計與圖面</td><td>30～60 天</td></tr>
+    <tr><td>報價與簽約</td><td>10～20 天</td></tr>
+    <tr><td>送審與備料</td><td>15～45 天</td></tr>
+    <tr><td>拆除到泥作</td><td>20～35 天</td></tr>
+    <tr><td>木作到油漆</td><td>25～40 天</td></tr>
+    <tr><td>安裝到交屋</td><td>10～20 天</td></tr>
+  </table></div>
+  <h3>工序三原則</h3>
+  <ul>
+    <li><b>濕的先做</b>：泥作、防水的水氣要先散，木作才不會受潮。</li>
+    <li><b>藏的先做</b>：水電管路在封板、貼磚前完成，並且拍照留紀錄。</li>
+    <li><b>髒的先做</b>：拆除、泥作的粉塵，排在油漆和設備之前。</li>
+  </ul>
+  <h3>提早丈量，少等一個月</h3>
+  <p>鋁窗、系統櫃、廚具、玻璃、木地板都要現場量了才能下單，備料常要 2～5 週。在前一個工種快完成時就先約丈量，不要等做完才叫人來。</p>
+  <div class="src">參考：OPEN Design〈裝潢流程怎麼排？七大階段與各工種進場順序〉</div>
+</article>
+
+<article class="art" id="permit" data-phase="before" data-icon="permit" data-sum="風貌管制、室內裝修許可、老宅補助，先查再動工。">
+  <div class="art-k">施工前 ・ 07</div>
+  <h2>法規與補助：動工前先查</h2>
+  <p class="lead">做到一半才發現要送審，是最傷的延誤。地點、房屋類型、施工範圍不同，要查的東西也不同。</p>
+  <h3>台南老屋常見要先確認的</h3>
+  <ul>
+    <li><b>風貌管制</b>：台南部分舊城區、歷史街區對立面材質、顏色、開窗、招牌、遮雨棚有規範；歷史建築還要文資審議。先向市府文化局或都發局查地址。</li>
+    <li><b>室內裝修許可</b>：大樓、公寓改隔間、動天花、改格局，可能需要申請，先向主管機關確認。</li>
+    <li><b>拆除前</b>：確認沒有動到結構牆、柱、梁。</li>
+  </ul>
+  <h3>老宅補助的基本概念</h3>
+  <ul>
+    <li>政府有針對屋齡 30 年以上老屋的外牆、屋頂防水、公共管線、無障礙等補助，項目與金額依各年度、各縣市公告為準。</li>
+    <li>申請前通常要先做<b>結構安全初步評估</b>（常見每棟約 1.2～1.5 萬元）。</li>
+    <li>多數採<b>先施工、先墊付，完工備查後才撥款</b>，資金要先準備好；施工照片與驗收資料一定要留。</li>
+  </ul>
+  <div class="tip"><b class="t">師傅小提醒</b><p>補助條件每年會變，申請前請以縣市建管處或都發局的最新公告為準，我們也可以協助整理施工紀錄。</p></div>
+  <div class="src">參考：OPEN Design〈台南老屋翻新完整解析〉；工程先生〈2026年最新的外牆修繕補助〉</div>
+</article>
+
+<!-- ── 施工中 ── -->
+<article class="art" id="demo" data-phase="during" data-img="img/p/0d1b0fe67d6def3b.webp" data-sum="先保護、再拆除；粉塵隔離、試拆打底層。">
+  <div class="art-k">施工中 ・ 01</div>
+  <h2>保護與拆除</h2>
+  <p class="lead">拆除是最快看到進度的一步，也是最容易出事的一步。保護做好、結構不碰，後面才順。</p>
+  <h3>拆之前</h3>
+  <ul>
+    <li>保留的地坪、門窗、電梯先鋪保護板；家具、床墊移出施工範圍。</li>
+    <li>粉塵會從門縫和冷氣迴風跑進別的房間：用塑膠布加骨架封隔、門口做雙層簾、冷氣出回風口封起來。家裡有幼兒或呼吸道敏感的人，拆除期間建議外宿。</li>
+    <li>外牆施工要搭鷹架、掛防塵網，同時顧到鄰居和路人安全。</li>
+  </ul>
+  <h3>拆的時候</h3>
+  <ul>
+    <li><b>結構牆、柱、梁不拆</b>（判斷方法見「屋況評估」）。</li>
+    <li>磁磚要整區重做時，先<b>試拆一小塊</b>，敲打底層聽聲音：打底紮實、平整，就可以保留，省下拆除和清運。</li>
+    <li>拆開後是看清楚舊管線、舊漏水痕跡的最好時機，拍照記錄，作為第一個驗收節點。</li>
+  </ul>
+  <div class="warn"><b class="t">常見錯誤</b>把「打掉一面牆」當成省錢或放大空間的捷徑，忽略結構風險。</div>
+  <div class="src">參考：OPEN Design〈磁磚膨拱處理決策指南〉、〈裝潢驗收完整指南〉；工程先生〈老屋翻修－為什麼不要隨便亂打牆〉</div>
+</article>
+
+<article class="art" id="mep" data-phase="during" data-img="img/p/843f5eaebaf0a611.webp" data-sum="迴路重新規劃、封板前拍照、鑽牆避開管線。">
+  <div class="art-k">施工中 ・ 02</div>
+  <h2>水電配管與電箱</h2>
+  <p class="lead">水電是最典型的「藏起來的工程」。封起來之前看清楚、拍清楚，以後維修和鑽牆都靠這份紀錄。</p>
+  <h3>電的部分</h3>
+  <ul>
+    <li>依設備清單規劃迴路：大功率電器（電磁爐、烤箱、冷氣、烘衣機）多半要<b>專用迴路</b>。</li>
+    <li>老屋電箱建議檢查後更新：無熔絲開關、<b>漏電斷路器</b>，每個迴路貼上清楚標示。</li>
+    <li>插座、開關、網路孔、電視孔的位置與高度，要對照家具擺放確認，不要被櫃子擋住。</li>
+  </ul>
+  <figure class="fig"><img src="img/p/ab1124a62e024a96.webp" alt="新電箱安裝" loading="lazy"><figcaption>金華路透天翻修：重新配管後換裝新電箱。</figcaption></figure>
+  <h3>水的部分</h3>
+  <ul>
+    <li>給水管封起來前要<b>試壓</b>，確認沒有滲漏。</li>
+    <li>排水管要有足夠洩水坡度，轉角不要太急，避免日後堵塞。</li>
+  </ul>
+  <h3>以後鑽牆不打到管線</h3>
+  <ul>
+    <li>RC 牆裡的鋼筋可能離牆面只有約 2.5 公分，管線也不一定在牆中間。</li>
+    <li>粉刷、磁磚只是表面，算鑽孔深度時不能把它們算成牆厚。</li>
+    <li>紅磚牆的管線埋得淺，打管溝約 2 公分即可，鑿太深牆容易沿溝裂開。</li>
+    <li>驗電筆只找得到「有電」的線，找不到水管；浴室、廚房蓮蓬頭和水龍頭後面那面牆盡量不要鑽。</li>
+  </ul>
+  <div class="tip"><b class="t">師傅小提醒</b><p>水電驗收最值得屋主親自到場。拿著平面圖一個一個點位確認，想像家具放上去的樣子；不能到場，也請要求每面牆的照片。</p></div>
+  <div class="src">參考：工程先生〈鑽牆時如何避開水電管路？〉；OPEN Design〈裝潢驗收完整指南〉；原泉〈裝修第一件事，不是挑風格〉</div>
+</article>
+
+<article class="art" id="window" data-phase="during" data-img="img/p/9566cc5d5ffff4f3.webp" data-sum="窗框固定、矽利康防水，填縫養護後才貼磚。">
+  <div class="art-k">施工中 ・ 03</div>
+  <h2>鋁窗安裝</h2>
+  <p class="lead">窗戶是老屋最常見的漏水點之一。框固定得牢、縫填得實、矽利康打得完整，缺一不可。</p>
+  <h3>安裝重點</h3>
+  <ul>
+    <li><b>固定</b>：新框要用水泥釘或膨脹螺絲鎖進結構體，一般自攻螺絲太短、不夠力。</li>
+    <li><b>填縫</b>：框與牆之間的縫（坎縫）要填實，<b>養護後才貼磚</b>，太早貼容易滲水。</li>
+    <li><b>矽利康</b>：外側交接處一定要打完整；潮濕時不容易附著，施工要挑好天氣。</li>
+    <li><b>玻璃</b>：5+5mm 膠合玻璃破裂時中間膠膜會撐住，比單層玻璃安全，但破了還是要換。</li>
+  </ul>
+  <h3>免拆框（包框）工法</h3>
+  <p>不拆舊框、直接在外面套新框，工期短、不用動泥作。防水主要靠矽利康，外側沒打好就會漏，適合舊框本身沒有漏水的情況。</p>
+  <div class="warn"><b class="t">常見錯誤</b>窗框整座拆掉重做卻沒重新做好坎縫，反而製造新的漏水點。</div>
+  <div class="src">參考：工程先生〈免拆框氣密窗安裝經驗分享〉、〈交屋整理打掃工具大公開〉；OPEN Design〈裝潢流程怎麼排？〉</div>
+</article>
+
+<article class="art" id="waterproof" data-phase="during" data-img="img/p/d4ef25752f4fd304.webp" data-sum="幾道塗佈、上翻多高、閉水試驗怎麼做。">
+  <div class="art-k">施工中 ・ 04</div>
+  <h2>浴室防水與閉水試驗</h2>
+  <p class="lead">防水做在磁磚下面，貼了就看不到。所以每一道都要確實，最後用閉水試驗證明它真的不漏。</p>
+  <h3>防水層包含哪些</h3>
+  <p>基面整理 → 底塗 → 轉角補強 → 主材多道 → 保護層。以彈性水泥系統為例，常見是<b>底塗 1 道＋主材 2 道</b>，淋浴區與地坪加到 3 道；每道要等乾，方向交叉塗。整體乾膜厚度常見約 1.0～1.5mm。</p>
+  <h3>上翻高度參考</h3>
+  <div class="tbl"><table>
+    <tr><th>區域</th><th>建議高度</th></tr>
+    <tr><td>淋浴區</td><td>180～200 公分（頂噴則做滿高）</td></tr>
+    <tr><td>洗手台、馬桶區</td><td>120～150 公分</td></tr>
+    <tr><td>乾區、門檻</td><td>30～60 公分</td></tr>
+    <tr><td>隔壁是衣櫃或木地板的牆</td><td>120 公分以上，兩面都要做</td></tr>
+  </table></div>
+  <h3>最容易漏的地方</h3>
+  <ul>
+    <li><b>陰角</b>：先塗一道，趁濕鋪 10～15 公分寬的補強網，再壓一道。</li>
+    <li><b>管根</b>：補強網剪口套進管子，往上包 5～10 公分。</li>
+    <li><b>落水頭</b>：防水要延伸進落水頭內緣，不是塗到邊就停。</li>
+  </ul>
+  <h3>閉水試驗怎麼做</h3>
+  <ol>
+    <li>防水養護完成後（約 3～7 天），塞住地排、擋住門檻。</li>
+    <li>放水約 3～5 公分高，在牆上標記水位。</li>
+    <li>靜置 24～48 小時，樓下有住戶建議 72 小時。</li>
+    <li>旁邊放一盆對照水，扣掉自然蒸發；觀察水位、樓下天花、隔壁牆腳。</li>
+    <li>確認不漏、排乾、乾燥後才做保護層和貼磚。</li>
+  </ol>
+  <figure class="fig"><img src="img/p/f28c302ef641845d.webp" alt="浴室防水塗佈施工" loading="lazy"><figcaption>南區浴室翻修：牆面與地面全面塗佈防水後才貼磚。</figcaption></figure>
+  <div class="warn"><b class="t">常見錯誤</b>趕工在防水還沒乾時塗下一道，或養護不夠就貼磚，防水層會起泡、被刮破。梅雨季乾燥時間要拉長。</div>
+  <div class="src">參考：OPEN Design〈浴室防水要做幾層才夠？塗佈道數、分區上翻高度與閉水試驗完整說明〉</div>
+</article>
+
+<article class="art" id="tile" data-phase="during" data-img="img/p/d412411545e8b8d8.webp" data-sum="伸縮縫、空鼓檢查、備品磚，鑽孔不開衝擊。">
+  <div class="art-k">施工中 ・ 05</div>
+  <h2>泥作貼磚</h2>
+  <p class="lead">磁磚膨起來、敲起來空空的，多半是當初貼的時候埋下的。打底、伸縮縫、養護做好，才能貼得久。</p>
+  <h3>貼磚重點</h3>
+  <ul>
+    <li><b>伸縮縫</b>：大面積地坪約每 4～6 公尺留一道，避免熱脹冷縮把磚擠膨。</li>
+    <li><b>打底與養護</b>：水泥配比、養護時間不足，是日後空鼓的主因之一。</li>
+    <li><b>洩水坡</b>：浴室地坪要讓水全部流向排水口。</li>
+    <li><b>備品磚</b>：完工時多留幾片，記下型號。以後局部修補才不會找不到同款。</li>
+    <li>選磚要看<b>實品</b>，不要只看型錄。</li>
+  </ul>
+  <h3>已經空鼓、膨拱怎麼判斷</h3>
+  <p>每片磚敲中間和四角，聲音空就算空鼓，算出空鼓片數佔總片數的比例：</p>
+  <div class="tbl"><table>
+    <tr><th>空鼓比例</th><th>常見處理</th></tr>
+    <tr><td>約 10% 以內、沒有擴散</td><td>可考慮打針灌注</td></tr>
+    <tr><td>約 10～30%</td><td>局部翻修</td></tr>
+    <tr><td>超過 30%，或有滲水、地不平</td><td>整區重做</td></tr>
+  </table></div>
+  <p>小範圍空心但不影響使用，其實可以先不動，灌注久了可能出現黑點或色差；但只換翹起那一片，周圍空鼓的磚通常幾個月後又會翹。</p>
+  <h3>在磁磚上鑽孔</h3>
+  <ul>
+    <li>穿透磁磚前<b>不要開衝擊模式</b>，低轉速起鑽、加水降溫，孔位離磚邊至少約 2 公分。</li>
+    <li>毛巾架等輕物可鑽磚縫；層板、鏡櫃、扶手要鑽在磚面，才鎖得牢。</li>
+  </ul>
+  <div class="src">參考：OPEN Design〈磁磚膨拱處理決策指南〉、〈磁磚鑽孔不破磚的完整手法〉；工程先生〈地磚空心如何修補？〉</div>
+</article>
+
+<article class="art" id="order" data-phase="during" data-img="img/p/4b5084269211a44c.webp" data-sum="木作、油漆、冷氣、地板誰先誰後。">
+  <div class="art-k">施工中 ・ 06</div>
+  <h2>木作、油漆與設備進場順序</h2>
+  <p class="lead">工班排錯順序，最常見的結果就是拆了重做。記住「濕的先、藏的先、髒的先」。</p>
+  <h3>30 坪老屋典型順序</h3>
+  <ol>
+    <li>保護、拆除（約 3～7 天）</li>
+    <li>水電配管（約 5～10 天）</li>
+    <li>鋁窗（約 2～5 天）</li>
+    <li>泥作、防水、貼磚（約 7～15 天）</li>
+    <li>冷氣配管（約 1～2 天）</li>
+    <li>木作（約 10～25 天）</li>
+    <li>油漆批土（約 7～15 天）</li>
+    <li>系統櫃、廚具（約 4～8 天）</li>
+    <li>地板（約 2～4 天）</li>
+    <li>燈具設備、細清（約 3～5 天）</li>
+  </ol>
+  <h3>最容易卡住的地方</h3>
+  <ul>
+    <li><b>冷氣分兩次進場</b>：冷媒管、排水管在木作封板前配好；室內外機等油漆完成後再掛。</li>
+    <li><b>大型設備先進、地板後鋪</b>，避免刮傷地板。</li>
+    <li><b>封板前驗收</b>：角材間距、板材品名、隔音棉有沒有放。</li>
+    <li><b>面漆前</b>：用手電筒斜照牆面，檢查批土平不平。</li>
+  </ul>
+  <div class="src">參考：OPEN Design〈裝潢流程怎麼排？七大階段與各工種進場順序〉、〈裝潢驗收完整指南〉</div>
+</article>
+
+<article class="art" id="checkpoints" data-phase="during" data-icon="check" data-sum="施工中五個一定要看的時間點。">
+  <div class="art-k">施工中 ・ 07</div>
+  <h2>施工中的五個驗收節點</h2>
+  <p class="lead">完工後才驗，很多東西已經封起來看不到了。這五個時間點，屋主最好到現場看一次。</p>
+  <div class="tbl"><table>
+    <tr><th>節點</th><th>看什麼</th></tr>
+    <tr><td><b>1. 拆除完成</b></td><td>結構狀況、舊管線走向、有沒有舊漏水痕跡</td></tr>
+    <tr><td><b>2. 水電封板前</b></td><td>插座開關位置高度、給水試壓、排水坡度；每面牆拍照量尺寸</td></tr>
+    <tr><td><b>3. 防水試水後</b></td><td>閉水試驗結果、照片或影片紀錄</td></tr>
+    <tr><td><b>4. 木作封板前</b></td><td>角材間距、板材品名、隔音棉、吊掛補強位置</td></tr>
+    <tr><td><b>5. 油漆面漆前</b></td><td>側光檢查批土平整度、轉角收邊</td></tr>
+  </table></div>
+  <div class="tip"><b class="t">師傅小提醒</b><p>每個節點的照片請好好保存，以後要鑽牆、修漏、申請補助備查都用得到。</p></div>
+  <div class="src">參考：OPEN Design〈裝潢驗收完整指南：分階段節點、逐項清單、缺失單與尾款保固〉</div>
+</article>
+
+<!-- ── 完工後 ── -->
+<article class="art" id="inspect" data-phase="after" data-img="img/p/e754ae4de3a38f0c.webp" data-sum="白天、自然光、全家一起，逐項試給你看。">
+  <div class="art-k">完工後 ・ 01</div>
+  <h2>完工總驗收清單</h2>
+  <p class="lead">驗收請挑白天、自然光，至少留兩到三小時；實際住的人一起來，因為好不好用只有使用的人最清楚。</p>
+  <h3>浴室與水</h3>
+  <ul>
+    <li>地上潑水，看水是不是全部流向排水口；往門口流就是缺失。</li>
+    <li>每個水龍頭開到底，看出水、排水、有沒有滲。</li>
+  </ul>
+  <h3>電</h3>
+  <ul>
+    <li>每個插座都要測；每個開關對應正確的燈；三路開關兩頭都能控制。</li>
+    <li>按漏電斷路器的測試鈕，確認會跳；電箱每個迴路都有標示。</li>
+  </ul>
+  <h3>泥作、木作、地板</h3>
+  <ul>
+    <li>用硬幣或小木棒輕敲磁磚，聽有沒有空心聲；少量不一定要重做，位置在受力處就要處理。</li>
+    <li>彈珠放地上看平不平；踩踏有沒有異音、彈跳。</li>
+    <li>門片與門框上下縫隙一致、開關順暢。</li>
+  </ul>
+  <h3>設備</h3>
+  <ul>
+    <li>冷氣冷暖都試、排水順、室內機水平；抽風機、抽油煙機用面紙測吸力。</li>
+    <li>鋁窗開關順、外側矽利康完整、鎖得上。</li>
+  </ul>
+  <figure class="fig"><img src="img/p/5ff40db28ad6f485.webp" alt="完工浴室" loading="lazy"><figcaption>梓官透天翻修完工浴室：乾濕分離、洩水坡導向排水口。</figcaption></figure>
+  <div class="src">參考：OPEN Design〈裝潢驗收完整指南〉</div>
+</article>
+
+<article class="art" id="punch" data-phase="after" data-icon="list" data-sum="缺失單怎麼寫、尾款什麼時候付、文件要拿齊。">
+  <div class="art-k">完工後 ・ 02</div>
+  <h2>缺失單、尾款與交屋文件</h2>
+  <p class="lead">驗收發現的問題，寫清楚、約好期限、複驗通過再付尾款，雙方都不會有爭議。</p>
+  <h3>缺失單要有</h3>
+  <p>編號、位置（例如「主臥衣櫃左邊第二片門」）、問題描述（盡量量化，例如「縫隙差約 3mm」）、改善方式、期限、複驗日期與結果、雙方簽名。</p>
+  <h3>尾款順序</h3>
+  <p>總驗 → 開缺失單 → 期限內改善 → 複驗通過 → 簽驗收確認 → 付尾款。若部分材料要等貨，可以只保留那一部分的款項，其餘先結清，並寫下來。</p>
+  <h3>合理要求與材料特性</h3>
+  <p>實木的細微伸縮、油漆在特定光線下的紋路，多半是材料特性不是施工瑕疵。小缺角也不一定要整片換新，整扇門拆換反而可能撞壞牆面和門框。</p>
+  <h3>交屋要拿齊的文件</h3>
+  <ul>
+    <li>結算明細、發票</li>
+    <li>設備說明書、保固卡、遙控器、備用鑰匙</li>
+    <li>備品磚、板材、油漆色號、五金型號</li>
+    <li>施工過程與完工照片（尤其是水電封板前）</li>
+  </ul>
+  <div class="src">參考：OPEN Design〈裝潢驗收完整指南〉；工程先生〈交屋整理打掃工具大公開〉</div>
+</article>
+
+<article class="art" id="warranty" data-phase="after" data-icon="shield" data-sum="各項工程常見保固年限，與保固不包含的事。">
+  <div class="art-k">完工後 ・ 03</div>
+  <h2>保固：保多久、保什麼</h2>
+  <p class="lead">保固要寫在紙上才算數。交屋時確認起算日、期限、範圍、不保項目與報修窗口。</p>
+  <h3>常見保固年限（參考）</h3>
+  <div class="tbl"><table>
+    <tr><th>項目</th><th>常見年限</th></tr>
+    <tr><td>防水抓漏</td><td>約 2～5 年</td></tr>
+    <tr><td>結構補強</td><td>約 5 年以上</td></tr>
+    <tr><td>水電管線</td><td>約 1～2 年</td></tr>
+    <tr><td>木作、系統櫃</td><td>約 1～2 年</td></tr>
+    <tr><td>油漆</td><td>約半年～1 年</td></tr>
+    <tr><td>廚衛設備</td><td>依原廠保固</td></tr>
+  </table></div>
+  <p style="font-size:.8rem;color:var(--mute)">實際以合約為準；保固通常從驗收合格日起算。</p>
+  <h3>保固通常不包含</h3>
+  <ul>
+    <li>正常使用的耗損、人為撞擊或使用不當</li>
+    <li>天災造成的損壞</li>
+    <li>交屋後找其他工班改動過的部分</li>
+  </ul>
+  <h3>發現問題時</h3>
+  <ol>
+    <li>先拍照，記下時間、位置。</li>
+    <li>用訊息或書面通知報修窗口，留下紀錄。</li>
+    <li>保固期內不要自己找別的工班修，否則原施工方可能無法判斷責任。</li>
+    <li>保固到期前做一次全面檢查，該修的一起處理。</li>
+  </ol>
+  <div class="src">參考：OPEN Design〈裝潢保固期限說明〉</div>
+</article>
+
+<article class="art" id="care" data-phase="after" data-img="img/p/89f8b9eaf2df467e.webp" data-sum="入住前通風、前半年觀察、浴室日常保養。">
+  <div class="art-k">完工後 ・ 04</div>
+  <h2>入住後的觀察與保養</h2>
+  <p class="lead">新裝修的房子要「住一陣子」才看得出狀況。前三到六個月多留意，小問題趁保固期處理。</p>
+  <h3>入住前</h3>
+  <p>細清後建議通風 2～4 週再搬入；家裡有嬰幼兒、孕婦或過敏體質，拉長到一個月以上，並在報價時就指定低甲醛板材。</p>
+  <h3>前 3～6 個月觀察重點</h3>
+  <ul>
+    <li>牆角、窗框有沒有新水痕（特別是下過大雨後）</li>
+    <li>門片能不能正常關上、五金有沒有鬆</li>
+    <li>地板有沒有新的異音，天花有沒有新裂縫</li>
+    <li>排水是否順暢</li>
+  </ul>
+  <h3>浴室日常保養</h3>
+  <ul>
+    <li>洗完澡用刮水器把積水刮掉，牆角、排水口周圍特別注意。</li>
+    <li>抽風機洗完後再開 20～30 分鐘。</li>
+    <li>每週用中性清潔劑帶過磁磚縫；瓶瓶罐罐不要長期放在地上。</li>
+    <li>磁磚縫有黑點就馬上處理，拖到整條變黑就難清了。清潔後可塗滲透型填縫封填劑，約 1～2 年重塗一次。</li>
+    <li>反覆發霉時，檢查抽風管有沒有真的接到室外。</li>
+  </ul>
+  <h3>小修補自己來</h3>
+  <ul>
+    <li>水龍頭水垢：專用除垢劑塗上、停一下、擦掉。</li>
+    <li>木門、木地板小凹痕：木材修補蠟筆塗上後用手搓開。</li>
+    <li>拋光石英磚上的薄灰：T 型刮刀「推」而不是「割」。</li>
+  </ul>
+  <div class="src">參考：OPEN Design〈裝潢驗收完整指南〉、〈磁磚縫清潔完整教學〉；工程先生〈交屋整理打掃工具大公開〉</div>
+</article>
+
+</div><!-- /topics -->
+
+<script>
+var ICONS={
+  budget:'<svg viewBox="0 0 64 64"><rect x="8" y="16" width="48" height="34" rx="2"/><path d="M8 26h48M16 40h10M42 36a4 4 0 1 0 0 .1"/></svg>',
+  quote:'<svg viewBox="0 0 64 64"><path d="M16 8h24l10 10v38H16z"/><path d="M40 8v10h10M22 28h22M22 36h22M22 44h14"/></svg>',
+  contract:'<svg viewBox="0 0 64 64"><path d="M14 8h30l8 8v40H14z"/><path d="M20 22h22M20 30h22M20 38h12M34 50c4-6 6 2 10-4 2 3 4 2 6 0"/></svg>',
+  schedule:'<svg viewBox="0 0 64 64"><rect x="8" y="12" width="48" height="44" rx="2"/><path d="M8 24h48M20 6v12M44 6v12M16 34h8M28 34h8M40 34h8M16 44h8M28 44h8"/></svg>',
+  permit:'<svg viewBox="0 0 64 64"><path d="M10 54V26L32 10l22 16v28z"/><path d="M24 54V38h16v16M28 28h8"/></svg>',
+  check:'<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><path d="M22 33l7 7 14-15"/></svg>',
+  list:'<svg viewBox="0 0 64 64"><rect x="12" y="8" width="40" height="48" rx="2"/><path d="M20 20l3 3 5-6M32 20h12M20 32l3 3 5-6M32 32h12M20 44l3 3 5-6M32 44h12"/></svg>',
+  shield:'<svg viewBox="0 0 64 64"><path d="M32 6l20 8v16c0 13-9 23-20 28C21 53 12 43 12 30V14z"/><path d="M24 32l6 6 11-12"/></svg>'
+};
+var PH={before:'施工前',during:'施工中',after:'完工後'};
+var arts=[].slice.call(document.querySelectorAll('.topics .art'));
+var cur=-1;
+arts.forEach(function(a,i){
+  var ph=a.dataset.phase, grid=document.querySelector('.cards[data-phase="'+ph+'"]');
+  var n=grid.children.length+1;
+  var b=document.createElement('a');
+  b.className='card';b.href='#t-'+a.id;
+  var media=a.dataset.img
+    ?'<div class="c-img"><img src="'+a.dataset.img+'" alt="" loading="lazy"><span class="c-step">'+String(n).padStart(2,'0')+'</span></div>'
+    :'<div class="c-icon">'+ICONS[a.dataset.icon]+'<span class="c-step">'+String(n).padStart(2,'0')+'</span></div>';
+  b.innerHTML=media+'<div class="c-body"><div class="c-t">'+a.querySelector('h2').textContent+'</div><div class="c-d">'+a.dataset.sum+'</div><div class="c-more">閱讀全文 →</div></div>';
+  grid.appendChild(b);
+});
+function render(i){
+  var a=arts[i];cur=i;
+  var body=document.getElementById('rd-body');
+  body.innerHTML=(a.dataset.img?'<div class="art-hero"><img src="'+a.dataset.img+'" alt=""></div>':'')+'<div class="art art-in">'+a.innerHTML+'</div>';
+  document.getElementById('rd-crumb').textContent='翻修教學 ／ '+PH[a.dataset.phase];
+  var p=document.querySelector('#rd-nav .prev'),nx=document.querySelector('#rd-nav .next');
+  p.disabled=i===0;nx.disabled=i===arts.length-1;
+  if(i>0)p.querySelector('b').textContent=arts[i-1].querySelector('h2').textContent;
+  if(i<arts.length-1)nx.querySelector('b').textContent=arts[i+1].querySelector('h2').textContent;
+  document.getElementById('reader').classList.add('on');
+  document.body.style.overflow='hidden';
+  document.getElementById('rd-panel').scrollTop=0;
+}
+function fromHash(){
+  var m=location.hash.match(/^#t-(.+)$/);
+  if(m){var i=arts.findIndex(function(a){return a.id===m[1];});if(i>-1){render(i);return;}}
+  document.getElementById('reader').classList.remove('on');document.body.style.overflow='';
+}
+function closeTopic(){
+  if(/^#t-/.test(location.hash)){
+    var ph=arts[cur]?arts[cur].dataset.phase:'';
+    history.replaceState(null,'',location.pathname+(ph?'#'+ph:''));
+  }
+  fromHash();
+}
+function stepTopic(d){var i=cur+d;if(i>=0&&i<arts.length)location.hash='#t-'+arts[i].id;}
+window.addEventListener('hashchange',fromHash);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeTopic();});
+fromHash();
+</script>
+</body>
+</html>

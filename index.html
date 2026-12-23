@@ -361,6 +361,19 @@ footer{background:#1a1714;padding:44px 5% 26px;text-align:center;position:relati
 .fade{opacity:0;transform:translateY(20px);transition:opacity .65s,transform .65s;}
 .fade.in{opacity:1;transform:none;}
 
+/* GUIDE ENTRY */
+.guide-card{position:relative;display:block;max-width:1100px;margin:0 auto;min-height:380px;overflow:hidden;background:#2a2420;color:#fff;}
+.guide-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.4);transition:transform .8s;}
+.guide-card:hover img{transform:scale(1.04);}
+.guide-in{position:relative;padding:56px 7%;max-width:640px;}
+.guide-t{font-family:'Noto Serif TC',serif;font-size:clamp(1.4rem,3vw,2.1rem);letter-spacing:.12em;line-height:1.4;}
+.guide-d{margin:12px 0 18px;font-size:.92rem;line-height:1.85;color:rgba(255,255,255,.82);}
+.guide-phases{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;}
+.guide-phases span{border:1px solid rgba(226,200,150,.55);color:#e2c896;padding:4px 12px;font-size:.75rem;letter-spacing:.14em;}
+.guide-btn{display:inline-block;background:#b5925a;color:#fff;padding:11px 26px;font-size:.8rem;letter-spacing:.2em;}
+.guide-card:hover .guide-btn{background:#c8a86e;}
+@media(max-width:680px){.guide-card{min-height:0;}.guide-in{padding:36px 20px;}}
+
 /* RESPONSIVE */
 @media(max-width:960px){#portfolio-grid{grid-template-columns:repeat(2,1fr);gap:26px 18px;}.about-grid{grid-template-columns:1fr;gap:44px;}.contact-grid{grid-template-columns:1fr;gap:44px;}#stats-bar{grid-template-columns:repeat(2,1fr);}}
 @media(max-width:680px){#nav{display:none;}.mob-nav-bar{display:flex;}#portfolio-grid{grid-template-columns:repeat(1,1fr);gap:26px;}.cf-row{grid-template-columns:1fr;}.about-frame{display:none;}.m-row{grid-template-columns:1fr;}}
@@ -402,6 +415,7 @@ footer{background:#1a1714;padding:44px 5% 26px;text-align:center;position:relati
   <a href="#design" onclick="toggleDr()">作品集</a>
   <a href="#about" onclick="toggleDr()">關於我們</a>
   <a href="#steps" onclick="toggleDr()">施工流程</a>
+  <a href="guide.html">翻修教學</a>
   <a href="#contact" onclick="toggleDr()">聯絡我們</a>
 </div>
 
@@ -421,6 +435,7 @@ footer{background:#1a1714;padding:44px 5% 26px;text-align:center;position:relati
   <a class="nav-link active" href="#design"><span class="nl-zh">作品集</span><span class="nl-en">DESIGN</span></a>
   <a class="nav-link" href="#about"><span class="nl-zh">關於我們</span><span class="nl-en">ABOUT</span></a>
   <a class="nav-link" href="#steps"><span class="nl-zh">施工流程</span><span class="nl-en">PROCESS</span></a>
+  <a class="nav-link" href="guide.html"><span class="nl-zh">翻修教學</span><span class="nl-en">GUIDE</span></a>
   <a class="nav-link" href="#contact"><span class="nl-zh">聯絡我們</span><span class="nl-en">CONTACT</span></a>
 </nav>
 
@@ -481,6 +496,23 @@ footer{background:#1a1714;padding:44px 5% 26px;text-align:center;position:relati
   </div>
   <div class="steps-list" id="steps-list"></div>
   <button class="sec-edit-btn" onclick="openMod('steps-modal')">✏ 編輯步驟</button>
+</section>
+
+<section id="guide" style="background:#f4f2ee;">
+  <div class="sec-head fade">
+    <div class="sec-en">Renovation Guide</div>
+    <div class="sec-zh">翻修教學</div>
+    <div class="sec-line"></div>
+  </div>
+  <a class="guide-card fade" href="guide.html">
+    <img src="img/p/46549fc64d1a1515.webp" alt="老屋翻修教學" loading="lazy">
+    <div class="guide-in">
+      <div class="guide-t">老屋翻修，從規劃到交屋</div>
+      <p class="guide-d">需求、屋況、預算報價、水電防水、驗收保固……把翻修會遇到的關鍵整理成 18 篇小教學。</p>
+      <div class="guide-phases"><span>01 施工前</span><span>02 施工中</span><span>03 完工後</span></div>
+      <span class="guide-btn">進入教學 →</span>
+    </div>
+  </a>
 </section>
 
 <section id="contact" class="editable-section">
