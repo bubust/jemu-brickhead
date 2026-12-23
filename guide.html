@@ -1,244 +1,142 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant-TW">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>老屋翻修教學｜施工前・施工中・完工後｜積木磚頭</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老屋翻修教學｜施工前、施工中、完工後｜積木磚頭</title>
 <meta name="description" content="積木磚頭整理的老屋翻修教學：施工前的需求、屋況、預算與報價，施工中的拆除、水電、鋁窗、防水、泥作與工序，完工後的驗收、保固與保養，一次看懂翻修全流程。">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://bubust.github.io/jemu-brickhead/guide.html">
 <meta property="og:type" content="article">
-<meta property="og:title" content="老屋翻修教學｜從規劃到交屋｜積木磚頭">
-<meta property="og:description" content="施工前・施工中・完工後，老屋翻修每個階段該注意什麼。">
+<meta property="og:site_name" content="積木磚頭">
+<meta property="og:title" content="老屋翻修教學｜施工前、施工中、完工後｜積木磚頭">
+<meta property="og:description" content="施工前、施工中、完工後，老屋翻修每個階段該注意什麼。">
 <meta property="og:url" content="https://bubust.github.io/jemu-brickhead/guide.html">
-<meta property="og:image" content="https://bubust.github.io/jemu-brickhead/img/p/46549fc64d1a1515.webp">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://bubust.github.io/jemu-brickhead/img/h/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4f2ee;--paper:#fbfaf7;--ink:#1a1714;--sub:#6b5f55;--mute:#8a7e74;--gold:#b5925a;--line:rgba(26,23,20,.1);--dark:#1a1714;}
-*{box-sizing:border-box;margin:0;padding:0;}
-html{scroll-behavior:smooth;}
-body{background:var(--bg);color:var(--ink);font-family:'Noto Sans TC',sans-serif;font-weight:300;line-height:1.85;-webkit-font-smoothing:antialiased;}
-a{color:inherit;text-decoration:none;}
-img{display:block;max-width:100%;}
-button{font:inherit;background:none;border:none;cursor:pointer;color:inherit;}
-
-/* TOP BAR */
-#top{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 5%;background:rgba(244,242,238,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
-.brand{font-family:'Noto Serif TC',serif;font-size:1.25rem;letter-spacing:.14em;}
-.brand em{font-style:normal;color:var(--gold);}
-.top-links{display:flex;gap:22px;font-size:.8rem;letter-spacing:.14em;color:var(--sub);}
-.top-links a:hover{color:var(--gold);}
-
-/* HERO */
-#ghero{position:relative;min-height:56vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#2a2420;}
-#ghero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.45);}
-#ghero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,16,12,.75),rgba(20,16,12,0) 70%);}
-.ghero-in{z-index:1;}
-.ghero-in{position:relative;padding:0 5% 48px;max-width:900px;}
-.g-en{font-family:'Cormorant Garamond',serif;letter-spacing:.45em;font-size:.82rem;color:#e2c896;text-transform:uppercase;margin-bottom:12px;}
-.g-h1{font-family:'Noto Serif TC',serif;font-weight:500;font-size:clamp(1.9rem,5vw,3.2rem);letter-spacing:.12em;line-height:1.35;}
-.g-lead{margin-top:14px;font-size:.95rem;color:rgba(255,255,255,.82);max-width:620px;}
-
-/* PHASE NAV */
-#phase-nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:var(--dark);}
-.pn{padding:22px 16px;text-align:center;color:rgba(242,237,228,.6);border-right:1px solid rgba(255,255,255,.08);transition:.2s;}
-.pn:last-child{border-right:none;}
-.pn:hover{background:rgba(255,255,255,.04);color:#f2ede4;}
-.pn-n{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--gold);line-height:1;}
-.pn-t{font-family:'Noto Serif TC',serif;font-size:1rem;letter-spacing:.2em;margin-top:6px;color:#f2ede4;}
-.pn-s{font-size:.7rem;letter-spacing:.12em;margin-top:4px;}
-
-/* PHASE */
-.phase{padding:72px 5% 64px;max-width:1240px;margin:0 auto;}
-.ph-head{display:flex;gap:22px;align-items:flex-end;margin-bottom:34px;border-bottom:1px solid var(--line);padding-bottom:20px;}
-.ph-num{font-family:'Cormorant Garamond',serif;font-size:4.2rem;line-height:.85;color:var(--gold);font-weight:300;}
-.ph-en{font-family:'Cormorant Garamond',serif;letter-spacing:.4em;font-size:.74rem;color:var(--gold);text-transform:uppercase;}
-.ph-zh{font-family:'Noto Serif TC',serif;font-size:clamp(1.4rem,3vw,2rem);letter-spacing:.14em;font-weight:500;}
-.ph-desc{color:var(--sub);font-size:.9rem;margin-top:2px;}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
-.card{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;text-align:left;transition:transform .25s,box-shadow .25s;overflow:hidden;}
-.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(26,23,20,.09);}
-.c-img{aspect-ratio:4/3;overflow:hidden;background:#2a2420;position:relative;}
-.c-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s;}
-.card:hover .c-img img{transform:scale(1.05);}
-.c-icon{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#231f1b,#3a3129);}
-.c-icon svg{width:64px;height:64px;stroke:var(--gold);fill:none;stroke-width:1.3;}
-.c-step{position:absolute;top:10px;left:10px;background:rgba(26,23,20,.72);color:#e2c896;font-family:'Cormorant Garamond',serif;font-size:.85rem;padding:2px 10px;letter-spacing:.1em;}
-.c-icon{position:relative;}
-.c-body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column;}
-.c-t{font-family:'Noto Serif TC',serif;font-size:1.08rem;letter-spacing:.08em;font-weight:500;}
-.c-d{font-size:.82rem;color:var(--sub);margin-top:6px;flex:1;line-height:1.75;}
-.c-more{margin-top:12px;font-size:.72rem;letter-spacing:.2em;color:var(--gold);}
-
-/* READER */
-#reader{position:fixed;inset:0;z-index:100;background:rgba(14,11,8,.55);display:none;justify-content:flex-end;}
-#reader.on{display:flex;}
-#rd-panel{width:min(760px,100%);height:100%;background:var(--paper);overflow-y:auto;animation:slideIn .28s ease;-webkit-overflow-scrolling:touch;}
-@keyframes slideIn{from{transform:translateX(40px);opacity:0;}to{transform:none;opacity:1;}}
-#rd-bar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:rgba(251,250,247,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
-#rd-crumb{font-size:.72rem;letter-spacing:.2em;color:var(--gold);}
-#rd-close{width:36px;height:36px;border-radius:50%;background:rgba(26,23,20,.06);font-size:1rem;}
-#rd-close:hover{background:var(--gold);color:#fff;}
-#rd-body{padding:0 0 40px;}
-#rd-nav{display:flex;gap:10px;padding:0 28px 34px;}
-#rd-nav button{flex:1;border:1px solid var(--line);padding:12px 14px;text-align:left;font-size:.8rem;color:var(--sub);background:#fff;}
-#rd-nav button:hover{border-color:var(--gold);color:var(--ink);}
-#rd-nav button span{display:block;font-size:.66rem;letter-spacing:.2em;color:var(--gold);}
-#rd-nav button.next{text-align:right;}
-#rd-nav button[disabled]{visibility:hidden;}
-
-/* ARTICLE */
-.topics{display:none;}
-.art-hero{aspect-ratio:16/9;overflow:hidden;background:#2a2420;}
-.art-hero img{width:100%;height:100%;object-fit:cover;}
-.art-in{padding:26px 28px 10px;}
-.art-k{font-size:.7rem;letter-spacing:.3em;color:var(--gold);}
-.art h2{font-family:'Noto Serif TC',serif;font-size:1.6rem;letter-spacing:.1em;font-weight:500;margin:6px 0 12px;line-height:1.45;}
-.art .lead{font-size:.98rem;color:var(--sub);border-left:2px solid var(--gold);padding-left:14px;margin-bottom:22px;}
-.art h3{font-family:'Noto Serif TC',serif;font-size:1.08rem;font-weight:500;letter-spacing:.08em;margin:26px 0 10px;display:flex;align-items:center;gap:10px;}
-.art h3::before{content:'';width:18px;height:1px;background:var(--gold);}
-.art p{font-size:.93rem;margin:8px 0;}
-.art ul,.art ol{padding-left:1.3em;margin:8px 0;}
-.art li{font-size:.92rem;margin:6px 0;}
-.art li b,.art p b{font-weight:500;color:var(--ink);}
-.art table{width:100%;border-collapse:collapse;font-size:.85rem;margin:10px 0;}
-.art th,.art td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top;}
-.art th{font-weight:500;background:rgba(181,146,90,.08);white-space:nowrap;}
-.tbl{overflow-x:auto;}
-.warn{background:#fbf1e6;border:1px solid rgba(181,146,90,.35);padding:14px 16px;margin:18px 0;}
-.warn b.t{display:block;font-weight:500;color:#9a6b2e;letter-spacing:.1em;margin-bottom:4px;font-size:.85rem;}
-.tip{background:#1f1b17;color:#efe8dc;padding:16px 18px;margin:18px 0;}
-.tip b.t{display:block;color:#e2c896;letter-spacing:.14em;font-weight:500;margin-bottom:4px;font-size:.85rem;}
-.tip li,.tip p{color:#e6dfd3;}
-.src{font-size:.75rem;color:var(--mute);border-top:1px solid var(--line);margin-top:26px;padding-top:12px;}
-.src a{color:var(--gold);text-decoration:underline;text-underline-offset:2px;}
-.fig{margin:16px 0;}
-.fig img{width:100%;max-height:420px;object-fit:cover;}
-.fig figcaption{font-size:.74rem;color:var(--mute);margin-top:6px;}
-
-/* FOOT */
-#cta{background:var(--dark);color:#f2ede4;text-align:center;padding:64px 5%;}
-#cta h2{font-family:'Noto Serif TC',serif;font-weight:500;letter-spacing:.14em;font-size:1.5rem;}
-#cta p{color:rgba(242,237,228,.6);margin:10px auto 24px;max-width:520px;font-size:.9rem;}
-.btn{display:inline-block;background:var(--gold);color:#fff;padding:12px 30px;letter-spacing:.2em;font-size:.82rem;}
-.btn:hover{background:#c8a86e;}
-#refs{padding:40px 5% 60px;max-width:1240px;margin:0 auto;font-size:.8rem;color:var(--mute);}
-#refs h3{font-family:'Noto Serif TC',serif;font-weight:500;color:var(--ink);letter-spacing:.12em;font-size:.95rem;margin-bottom:8px;}
-#refs li{margin:4px 0 4px 1.2em;}
-#refs a{color:var(--gold);}
-
-@media(max-width:960px){.cards{grid-template-columns:repeat(2,1fr);}}
-@media(max-width:640px){
-  .top-links a.hide-m{display:none;}
-  .top-links{gap:14px;}
-  #ghero{min-height:46vh;}
-  .ghero-in{padding-bottom:32px;}
-  .pn{padding:14px 6px;}
-  .pn-n{font-size:1.5rem;}
-  .pn-t{font-size:.88rem;letter-spacing:.12em;}
-  .pn-s{display:none;}
-  .phase{padding:44px 16px 40px;}
-  .ph-head{gap:14px;margin-bottom:20px;padding-bottom:14px;}
-  .ph-num{font-size:3rem;}
-  .cards{grid-template-columns:1fr;gap:12px;}
-  .card{flex-direction:row;}
-  .ph-head{align-items:center;}
-  .c-img,.c-icon{aspect-ratio:auto;width:108px;min-height:108px;flex-shrink:0;align-self:stretch;}
-  .c-img img{position:absolute;inset:0;}
-  .c-icon svg{width:40px;height:40px;}
-  .c-step{top:6px;left:6px;font-size:.72rem;padding:1px 7px;}
-  .c-body{padding:12px 14px;}
-  .c-t{font-size:.98rem;}
-  .c-d{font-size:.78rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
-  .c-more{display:none;}
-  .art-in{padding:20px 18px 6px;}
-  .art h2{font-size:1.35rem;}
-  #rd-nav{padding:0 18px 28px;}
-  #refs{padding:32px 16px 48px;}
+:root{color-scheme:light;--ink:#1d1a18;--sub:#5c5550;--brick:#a5402b;--line:#0a7d3c;--wash:#f1efec;--rule:#d9d4ce;--joint:5px}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-padding-top:96px;-webkit-text-size-adjust:100%}
+body{background:#fff;color:var(--ink);font:17px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip;padding-bottom:76px}
+img{display:block;width:100%;height:100%;object-fit:cover;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+h1{font-size:clamp(29px,7.6vw,52px);line-height:1.2;font-weight:900;letter-spacing:-.01em}
+h2{font-size:clamp(26px,6.4vw,40px);line-height:1.25;font-weight:900}
+h1,h2,h3{text-wrap:balance}p,.ask span{text-wrap:pretty}
+.w{max-width:1160px;margin:auto;padding-inline:18px}
+.band{padding-block:clamp(44px,6vw,84px)}
+.lead{color:var(--sub);margin-top:8px;max-width:36em}
+.wash{background:var(--wash)}
+/* 頁首：跟首頁相同 */
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--rule)}
+.top .r{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:3px}
+.logo{font-weight:900;font-size:21px;white-space:nowrap}.logo i{font-style:normal;color:var(--brick)}
+.tel{font-weight:700;font-size:16px;white-space:nowrap;padding:8px 0}
+.tabs{display:flex;justify-content:space-between;gap:2px;overflow-x:auto;scrollbar-width:none}
+.tabs a{padding:8px 2px 10px;white-space:nowrap;font-weight:500;font-size:16px;border-bottom:3px solid transparent}
+.tabs a:hover,.tabs a[aria-current]{border-color:var(--brick)}
+.go{display:flex;align-items:center;justify-content:center;background:var(--line);color:#fff;font-weight:700;font-size:19px;min-height:60px;padding:10px 24px;text-align:center}
+.go:hover{background:#086631}
+/* 開頭與三個階段 */
+.intro{padding-block:20px 0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--joint);margin-top:18px}
+.three a{background:var(--brick);color:#fff;padding:14px 12px 12px;line-height:1.35}
+.three a:hover{background:#7c2c1c}
+.three b{display:block;font-size:21px;font-weight:900}.three span{font-size:15.5px;color:#fbe5de}
+.phase .pics{display:grid;grid-template-columns:1fr 2fr 1fr;gap:var(--joint);margin-top:18px}
+.b{position:relative;overflow:hidden;background:#ccc;height:clamp(104px,29vw,190px)}
+.b span{position:absolute;left:0;bottom:0;background:#fff;font-size:14px;font-weight:700;line-height:1.3;padding:4px 8px 2px}
+.ask{list-style:none;padding:0;margin-top:20px;border-top:2px solid var(--ink)}
+.ask a{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:15px 0;border-bottom:1px solid var(--rule)}
+.ask b{font-size:19px;line-height:1.4}.ask a:hover b{color:var(--brick)}
+.ask span{color:var(--sub);font-size:16px;line-height:1.5;grid-column:1}
+.ask i{font-style:normal;color:var(--brick);font-size:28px;line-height:1;grid-area:1/2/3/3;align-self:center}
+.refs{font-size:15.5px;color:var(--sub)}.refs h2{font-size:20px;color:var(--ink);margin-bottom:6px}
+.refs ul{padding-left:1.2em;margin-top:8px}.refs a{display:inline-block;padding:5px 0;text-decoration:underline;text-underline-offset:3px}
+.end{background:var(--ink);color:#fff}.end .lead,.end dt{color:#cfc8c2}.end .go{margin-top:20px}
+.end dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin-top:22px}.end dd{margin:0;font-weight:500}
+.end .copy{margin-top:34px;font-size:14.5px;color:#a8a09a}
+.bar{position:fixed;inset:auto 0 0;z-index:15;display:grid;grid-template-columns:1fr 1.7fr;background:#fff;border-top:1px solid var(--rule);padding-bottom:env(safe-area-inset-bottom,0)}
+.bar a{display:grid;place-items:center;min-height:60px;font-weight:700;font-size:18px}.bar a:last-child{background:var(--line);color:#fff}
+/* 文章 */
+.topics{display:none}
+dialog{border:0;padding:0;width:min(760px,100%);max-width:100%;height:100%;max-height:100%;margin:0 auto;background:#fff;color:var(--ink);overscroll-behavior:contain}
+dialog::backdrop{background:rgba(20,16,14,.72)}
+.lock,.lock body{overflow:hidden}
+.dh{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;padding:6px 18px}
+.dh span{font-weight:700}.dh button{padding:10px 0 10px 18px;font-weight:700;min-height:48px;white-space:nowrap}
+.hero{height:clamp(200px,52vw,360px)}
+.art{padding:22px 18px 8px;line-height:1.75}
+.art-k{display:none}
+.art h2{font-size:clamp(26px,6.4vw,34px)}
+.art .lead{font-size:18px;line-height:1.7}
+.art h3{font-size:21px;line-height:1.4;font-weight:900;margin:34px 0 8px}
+.art p{margin:10px 0}.art ul,.art ol{padding-left:1.35em;margin:10px 0}.art li{margin:9px 0}.art li::marker{color:var(--brick);font-weight:700}
+.tbl{overflow-x:auto;margin:14px 0}
+.art table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.55;border-top:2px solid var(--ink)}
+.art th,.art td{border-bottom:1px solid var(--rule);padding:10px 14px 10px 0;text-align:left;vertical-align:top}
+.art :is(th,td):last-child{padding-right:0}.art th{color:var(--sub);font-weight:500;font-size:15px}.art td:first-child{font-weight:700;min-width:5.5em}
+.warn,.tip{padding:16px 18px;margin:24px 0;background:var(--wash)}.warn{background:#f9e9e3}
+.warn b.t,.tip b.t{display:block;font-size:18px;font-weight:900;margin-bottom:2px}.warn b.t{color:var(--brick)}
+.tip>:last-child,.warn>:last-child{margin-bottom:0}.tip p{margin-top:0}
+.fig{margin:20px 0}.fig img{height:auto;max-height:440px}.fig figcaption{font-size:15.5px;color:var(--sub);line-height:1.5;padding-top:7px}
+.src{font-size:15px;color:var(--sub);line-height:1.6;border-top:1px solid var(--rule);margin-top:30px;padding-top:12px}.src a{text-decoration:underline}
+.art .note{font-size:15.5px;color:var(--sub);line-height:1.6}
+.dend{padding:14px 18px 36px}.pn b{display:block;text-wrap:balance}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:var(--joint);margin-top:var(--joint)}
+.pn button{background:var(--wash);padding:14px 16px;line-height:1.4;display:block;min-height:86px}.pn button:hover{background:#e6e2dc}
+.pn span{display:block;font-size:15px;color:var(--sub)}.pn .next{text-align:right}.pn button:disabled{visibility:hidden}
+@media(min-width:760px){
+ body{padding-bottom:0}.bar{display:none}.w{padding-inline:32px}
+ html{scroll-padding-top:40px}
+ .top>.w{display:flex;align-items:center;gap:36px}.top .r{flex:1;padding:12px 0}.tabs{gap:28px;overflow:visible}.tabs a{font-size:17px;padding:14px 0 11px}
+ .intro{padding-top:34px}.intro .lead{font-size:18px}.three{margin-top:26px}.three a{padding:20px 24px 18px}.three b{font-size:28px}.three span{font-size:17px}
+ .phase .w{display:grid;grid-template-columns:1fr 1.5fr;gap:64px;align-items:start}
+ .phase .ask{margin-top:8px}
+ .phase .pics{grid-template-columns:1fr 1fr;margin-top:24px}.b{height:150px}.b:nth-child(2){grid-column:1/-1;order:-1;height:250px}
+ .end .w{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}.end .copy{grid-column:1/-1}.end dl{margin-top:8px;align-content:start}.go{justify-self:start;min-width:300px}.end .go{display:inline-flex}
+ .art{padding:30px 44px 8px}.dend{padding:14px 44px 44px}.dh{padding-inline:44px}
 }
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
 </head>
 <body>
 
-<header id="top">
-  <a class="brand" href="./">積木<em>磚頭</em></a>
-  <nav class="top-links">
-    <a href="./#cases" class="hide-m">案例</a>
-    <a href="#before">施工前</a>
-    <a href="#during">施工中</a>
-    <a href="#after">完工後</a>
-  </nav>
-</header>
+<header class="top"><div class="w"><div class="r"><a class="logo" href="./">積木<i>磚頭</i></a><a class="tel" href="tel:0911940368" data-t="phone">0911 940 368</a></div>
+<nav class="tabs" aria-label="主要分類"><a href="./#old">老屋翻修</a><a href="./#kitchen">廚具</a><a href="./#bath">浴室</a><a href="./#cases">案例</a><a href="guide.html" aria-current="page">翻修教學</a></nav></div></header>
 
-<div id="ghero">
-  <img src="img/p/46549fc64d1a1515.webp" alt="積木磚頭梓官透天翻修完工外觀">
-  <div class="ghero-in">
-    <div class="g-en">Renovation Guide</div>
-    <h1 class="g-h1">老屋翻修教學<br>從規劃到交屋</h1>
-    <p class="g-lead">翻修最怕「做了才知道」。我們把一間房子從評估、施工到交屋會遇到的關鍵，分成施工前、施工中、完工後三個階段，點開每一篇就能看到重點、常見錯誤與檢查方法。</p>
-  </div>
-</div>
+<main>
+<section class="intro"><div class="w"><h1>老屋翻修教學</h1><p class="lead">整理成 18 篇，照您現在的階段看就好。</p>
+<nav class="three" aria-label="翻修階段"><a href="#before"><b>施工前</b><span>7 篇</span></a><a href="#during"><b>施工中</b><span>7 篇</span></a><a href="#after"><b>完工後</b><span>4 篇</span></a></nav></div></section>
 
-<nav id="phase-nav">
-  <a class="pn" href="#before"><div class="pn-n">01</div><div class="pn-t">施工前</div><div class="pn-s">需求・屋況・預算・報價</div></a>
-  <a class="pn" href="#during"><div class="pn-n">02</div><div class="pn-t">施工中</div><div class="pn-s">拆除・水電・防水・泥作</div></a>
-  <a class="pn" href="#after"><div class="pn-n">03</div><div class="pn-t">完工後</div><div class="pn-s">驗收・保固・保養</div></a>
-</nav>
+<section class="band phase" id="before"><div class="w"><div><h2>施工前</h2><p class="lead">先看清楚屋況，再談預算和簽約。</p><div class="pics"><a class="b" href="#t-survey"><img src="img/h/zi_b.webp" width="794" height="872" alt="老屋外觀" loading="lazy" decoding="async"><span>老屋外觀</span></a><a class="b" href="#t-survey"><img src="img/h/g_wall.webp" width="840" height="620" alt="壁癌" loading="lazy" decoding="async"><span>壁癌</span></a><a class="b" href="#t-survey"><img src="img/h/g_box.webp" width="560" height="560" alt="舊電箱" loading="lazy" decoding="async"><span>舊電箱</span></a></div></div><ul class="ask" data-phase="before"></ul></div></section>
+<section class="band phase wash" id="during"><div class="w"><div><h2>施工中</h2><p class="lead">會被蓋住的先做，封起來之前先檢查。</p><div class="pics"><a class="b" href="#t-demo"><img src="img/h/g_demo.webp" width="840" height="620" alt="拆除" loading="lazy" decoding="async"><span>拆除</span></a><a class="b" href="#t-mep"><img src="img/h/g_mep.webp" width="840" height="620" alt="水電配管" loading="lazy" decoding="async"><span>水電配管</span></a><a class="b" href="#t-waterproof"><img src="img/h/4590872b.webp" width="750" height="1000" alt="防水" loading="lazy" decoding="async"><span>防水</span></a></div></div><ul class="ask" data-phase="during"></ul></div></section>
+<section class="band phase" id="after"><div class="w"><div><h2>完工後</h2><p class="lead">付尾款前先驗清楚，入住後知道怎麼保養。</p><div class="pics"><a class="b" href="#t-care"><img src="img/h/b_zi_a.webp" width="794" height="872" alt="浴室" loading="lazy" decoding="async"><span>浴室</span></a><a class="b" href="#t-inspect"><img src="img/h/g_room.webp" width="840" height="620" alt="房間" loading="lazy" decoding="async"><span>房間</span></a><a class="b" href="#t-inspect"><img src="img/h/k_dong_a.webp" width="794" height="872" alt="廚房" loading="lazy" decoding="async"><span>廚房</span></a></div></div><ul class="ask" data-phase="after"></ul></div></section>
 
-<!-- ═════════ PHASE 1 ═════════ -->
-<section class="phase" id="before">
-  <div class="ph-head">
-    <div class="ph-num">01</div>
-    <div><div class="ph-en">Before</div><div class="ph-zh">施工前｜規劃與評估</div><div class="ph-desc">這個階段花的時間，會在施工中省回來。</div></div>
-  </div>
-  <div class="cards" data-phase="before"></div>
-</section>
-
-<!-- ═════════ PHASE 2 ═════════ -->
-<section class="phase" id="during" style="background:var(--paper);max-width:none;">
-  <div style="max-width:1240px;margin:0 auto;">
-  <div class="ph-head">
-    <div class="ph-num">02</div>
-    <div><div class="ph-en">During</div><div class="ph-zh">施工中｜工序與工法</div><div class="ph-desc">濕的先做、藏的先做、髒的先做。</div></div>
-  </div>
-  <div class="cards" data-phase="during"></div>
-  </div>
-</section>
-
-<!-- ═════════ PHASE 3 ═════════ -->
-<section class="phase" id="after">
-  <div class="ph-head">
-    <div class="ph-num">03</div>
-    <div><div class="ph-en">After</div><div class="ph-zh">完工後｜驗收與保養</div><div class="ph-desc">尾款之前要驗清楚，入住之後要看得懂。</div></div>
-  </div>
-  <div class="cards" data-phase="after"></div>
-</section>
-
-<section id="cta">
-  <h2>想知道你家的房子適合怎麼翻？</h2>
-  <p>每間老屋的結構、管線與漏水狀況都不一樣。歡迎找我們到現場看，先評估再估價。</p>
-  <a class="btn" href="./#contact">聯絡積木磚頭</a>
-</section>
-
-<section id="refs">
-  <h3>參考資料</h3>
-  <p>本教學參考下列公開文章重新整理、改寫，並搭配積木磚頭自己的施工照片。文中數字多為業界常見參考值，實際做法、費用與年限仍以現場評估與合約為準。完整內容請看原文：</p>
+<section class="refs"><div class="w" style="padding-bottom:44px"><h2>參考資料</h2>
+<p>這些教學參考下列公開文章重新整理、改寫，並搭配積木磚頭自己的施工照片。文中數字多為業界常見參考值，實際做法、費用與年限仍以現場評估與合約為準。完整內容請看原文：</p>
   <ul>
     <li><a href="https://engineeringlifetw.com/category/home-knowledge/house-repairing/" target="_blank" rel="noopener">工程先生的現場實戰筆記｜房屋修繕</a></li>
     <li><a href="https://www.openworld.tv/blog/" target="_blank" rel="noopener">OPEN Design 裝修知識庫</a></li>
     <li><a href="https://yuanchyuanltd.com/journal/" target="_blank" rel="noopener">原泉裝修筆記｜裝修入門指南</a></li>
   </ul>
-</section>
+</div></section>
+</main>
 
-<!-- READER -->
-<div id="reader" onclick="if(event.target===this)closeTopic()">
-  <div id="rd-panel">
-    <div id="rd-bar"><span id="rd-crumb"></span><button id="rd-close" onclick="closeTopic()" aria-label="關閉">✕</button></div>
-    <div id="rd-body"></div>
-    <div id="rd-nav"><button class="prev" onclick="stepTopic(-1)"><span>上一篇</span><b></b></button><button class="next" onclick="stepTopic(1)"><span>下一篇</span><b></b></button></div>
-  </div>
-</div>
+<section class="band end"><div class="w"><div><h2>先聊聊您家的狀況</h2><p class="lead">傳幾張現在的照片，告訴我們地點、大概坪數和想改哪裡，再約時間到現場丈量。</p><a class="go" href="https://line.me/ti/p/~bubust" target="_blank" rel="noopener" data-line>加 LINE 約丈量</a></div>
+<dl><dt>電話</dt><dd><a href="tel:0911940368" data-t="phone">0911 940 368</a></dd><dt>時間</dt><dd data-t="hours">週一至週六　08:00 – 18:00</dd><dt>地區</dt><dd data-t="area">台南市・高雄市</dd><dt>公司</dt><dd>紅豆國際有限公司</dd><dt>統編</dt><dd>00194396</dd></dl>
+<p class="copy">© 積木磚頭 JEMU BRICKHEAD</p></div></section>
+
+<div class="bar"><a href="tel:0911940368">打電話</a><a href="https://line.me/ti/p/~bubust" target="_blank" rel="noopener" data-line>LINE 約丈量</a></div>
+
+<dialog id="reader" aria-labelledby="rt"><div class="dh"><span id="rk"></span><button type="button" id="rx">關閉</button></div><div id="rb"></div>
+<div class="dend"><a class="go" href="https://line.me/ti/p/~bubust" target="_blank" rel="noopener" data-line>用 LINE 問我們</a><div class="pn"><button type="button" class="prev"><span>上一篇</span><b></b></button><button type="button" class="next"><span>下一篇</span><b></b></button></div></div></dialog>
 
 <!-- ═════════ TOPICS（文章內容）═════════ -->
 <div class="topics">
@@ -477,7 +375,7 @@ button{font:inherit;background:none;border:none;cursor:pointer;color:inherit;}
   <div class="src">參考：工程先生〈免拆框氣密窗安裝經驗分享〉、〈交屋整理打掃工具大公開〉；OPEN Design〈裝潢流程怎麼排？〉</div>
 </article>
 
-<article class="art" id="waterproof" data-phase="during" data-img="img/p/d4ef25752f4fd304.webp" data-sum="幾道塗佈、上翻多高、閉水試驗怎麼做。">
+<article class="art" id="waterproof" data-phase="during" data-img="img/p/4590872b3a6ada98.webp" data-sum="幾道塗佈、上翻多高、閉水試驗怎麼做。">
   <div class="art-k">施工中 ・ 04</div>
   <h2>浴室防水與閉水試驗</h2>
   <p class="lead">防水做在磁磚下面，貼了就看不到。所以每一道都要確實，最後用閉水試驗證明它真的不漏。</p>
@@ -539,7 +437,7 @@ button{font:inherit;background:none;border:none;cursor:pointer;color:inherit;}
   <div class="src">參考：OPEN Design〈磁磚膨拱處理決策指南〉、〈磁磚鑽孔不破磚的完整手法〉；工程先生〈地磚空心如何修補？〉</div>
 </article>
 
-<article class="art" id="order" data-phase="during" data-img="img/p/4b5084269211a44c.webp" data-sum="木作、油漆、冷氣、地板誰先誰後。">
+<article class="art" id="order" data-phase="during" data-img="img/p/dd6bcc69a6813a3a.webp" data-sum="木作、油漆、冷氣、地板誰先誰後。">
   <div class="art-k">施工中 ・ 06</div>
   <h2>木作、油漆與設備進場順序</h2>
   <p class="lead">工班排錯順序，最常見的結果就是拆了重做。記住「濕的先、藏的先、髒的先」。</p>
@@ -653,7 +551,7 @@ button{font:inherit;background:none;border:none;cursor:pointer;color:inherit;}
     <li>客戶自備材料或設備本身的瑕疵</li>
     <li>合約範圍外的舊結構、舊管線</li>
   </ul>
-  <p style="font-size:.8rem;color:var(--mute)">個別工程以簽訂的合約為準。保固期滿後，不影響您依民法承攬規定可以主張的權利。</p>
+  <p class="note">個別工程以簽訂的合約為準。保固期滿後，不影響您依民法承攬規定可以主張的權利。</p>
   <h3>發現問題時</h3>
   <ol>
     <li>先拍照，記下時間、位置。</li>
@@ -697,59 +595,49 @@ button{font:inherit;background:none;border:none;cursor:pointer;color:inherit;}
 </div><!-- /topics -->
 
 <script>
-var ICONS={
-  budget:'<svg viewBox="0 0 64 64"><rect x="8" y="16" width="48" height="34" rx="2"/><path d="M8 26h48M16 40h10M42 36a4 4 0 1 0 0 .1"/></svg>',
-  quote:'<svg viewBox="0 0 64 64"><path d="M16 8h24l10 10v38H16z"/><path d="M40 8v10h10M22 28h22M22 36h22M22 44h14"/></svg>',
-  contract:'<svg viewBox="0 0 64 64"><path d="M14 8h30l8 8v40H14z"/><path d="M20 22h22M20 30h22M20 38h12M34 50c4-6 6 2 10-4 2 3 4 2 6 0"/></svg>',
-  schedule:'<svg viewBox="0 0 64 64"><rect x="8" y="12" width="48" height="44" rx="2"/><path d="M8 24h48M20 6v12M44 6v12M16 34h8M28 34h8M40 34h8M16 44h8M28 44h8"/></svg>',
-  permit:'<svg viewBox="0 0 64 64"><path d="M10 54V26L32 10l22 16v28z"/><path d="M24 54V38h16v16M28 28h8"/></svg>',
-  check:'<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><path d="M22 33l7 7 14-15"/></svg>',
-  list:'<svg viewBox="0 0 64 64"><rect x="12" y="8" width="40" height="48" rx="2"/><path d="M20 20l3 3 5-6M32 20h12M20 32l3 3 5-6M32 32h12M20 44l3 3 5-6M32 44h12"/></svg>',
-  shield:'<svg viewBox="0 0 64 64"><path d="M32 6l20 8v16c0 13-9 23-20 28C21 53 12 43 12 30V14z"/><path d="M24 32l6 6 11-12"/></svg>'
-};
-var PH={before:'施工前',during:'施工中',after:'完工後'};
-var arts=[].slice.call(document.querySelectorAll('.topics .art'));
-var cur=-1;
-arts.forEach(function(a,i){
-  var ph=a.dataset.phase, grid=document.querySelector('.cards[data-phase="'+ph+'"]');
-  var n=grid.children.length+1;
-  var b=document.createElement('a');
-  b.className='card';b.href='#t-'+a.id;
-  var media=a.dataset.img
-    ?'<div class="c-img"><img src="'+a.dataset.img+'" alt="" loading="lazy"><span class="c-step">'+String(n).padStart(2,'0')+'</span></div>'
-    :'<div class="c-icon">'+ICONS[a.dataset.icon]+'<span class="c-step">'+String(n).padStart(2,'0')+'</span></div>';
-  b.innerHTML=media+'<div class="c-body"><div class="c-t">'+a.querySelector('h2').textContent+'</div><div class="c-d">'+a.dataset.sum+'</div><div class="c-more">閱讀全文 →</div></div>';
-  grid.appendChild(b);
+(function(){
+'use strict';
+var $=function(s){return document.querySelector(s)},all=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+var PH={before:'施工前',during:'施工中',after:'完工後'},arts=all('.topics .art'),dlg=$('#reader'),cur=-1,openedHere=false,clicked=false;
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function name(a){return a.querySelector('h2').textContent}
+function same(a){return arts.filter(function(x){return x.dataset.phase===a.dataset.phase})}
+// 文章清單：新增一篇 <article> 就會自動出現
+arts.forEach(function(a){
+  var l=el('li'),k=el('a');k.href='#t-'+a.id;k.appendChild(el('b','',name(a)));k.appendChild(el('span','',a.dataset.sum));
+  var i=el('i','','›');i.setAttribute('aria-hidden','true');k.appendChild(i);l.appendChild(k);$('.ask[data-phase="'+a.dataset.phase+'"]').appendChild(l);
 });
-function render(i){
-  var a=arts[i];cur=i;
-  var body=document.getElementById('rd-body');
-  body.innerHTML=(a.dataset.img?'<div class="art-hero"><img src="'+a.dataset.img+'" alt=""></div>':'')+'<div class="art art-in">'+a.innerHTML+'</div>';
-  document.getElementById('rd-crumb').textContent='翻修教學 ／ '+PH[a.dataset.phase];
-  var p=document.querySelector('#rd-nav .prev'),nx=document.querySelector('#rd-nav .next');
-  p.disabled=i===0;nx.disabled=i===arts.length-1;
-  if(i>0)p.querySelector('b').textContent=arts[i-1].querySelector('h2').textContent;
-  if(i<arts.length-1)nx.querySelector('b').textContent=arts[i+1].querySelector('h2').textContent;
-  document.getElementById('reader').classList.add('on');
-  document.body.style.overflow='hidden';
-  document.getElementById('rd-panel').scrollTop=0;
+function show(i){
+  var a=arts[i],g=same(a),b=$('#rb');cur=i;b.textContent='';
+  if(a.dataset.img){var h=el('div','hero'),m=el('img');m.src=a.dataset.img;m.alt='';h.appendChild(m);b.appendChild(h)}
+  var d=el('div','art');d.innerHTML=a.innerHTML;d.querySelector('h2').id='rt';b.appendChild(d);
+  $('#rk').textContent=PH[a.dataset.phase]+'　'+(g.indexOf(a)+1)+' / '+g.length;
+  [['.prev',i-1],['.next',i+1]].forEach(function(x){var n=$('.pn '+x[0]),t=arts[x[1]];n.disabled=!t;n.querySelector('b').textContent=t?name(t):''});
+  if(!dlg.open)dlg.showModal();dlg.scrollTop=0;document.documentElement.classList.add('lock');
 }
-function fromHash(){
-  var m=location.hash.match(/^#t-(.+)$/);
-  if(m){var i=arts.findIndex(function(a){return a.id===m[1];});if(i>-1){render(i);return;}}
-  document.getElementById('reader').classList.remove('on');document.body.style.overflow='';
+function route(){
+  var m=/^#t-(.+)$/.exec(location.hash),i=m?arts.findIndex(function(a){return a.id===m[1]}):-1;
+  if(i>-1){if(!dlg.open)openedHere=clicked;clicked=false;show(i);return}
+  clicked=false;if(dlg.open)dlg.close();document.documentElement.classList.remove('lock');
 }
-function closeTopic(){
-  if(/^#t-/.test(location.hash)){
-    var ph=arts[cur]?arts[cur].dataset.phase:'';
-    history.replaceState(null,'',location.pathname+(ph?'#'+ph:''));
-  }
-  fromHash();
+function close(){
+  if(openedHere){history.back();return}
+  var p=arts[cur].dataset.phase;history.replaceState(null,'','#'+p);route();document.getElementById(p).scrollIntoView({behavior:'instant'});
 }
-function stepTopic(d){var i=cur+d;if(i>=0&&i<arts.length)location.hash='#t-'+arts[i].id;}
-window.addEventListener('hashchange',fromHash);
-document.addEventListener('keydown',function(e){if(e.key==='Escape')closeTopic();});
-fromHash();
+function step(n){location.replace('#t-'+arts[cur+n].id)}
+document.addEventListener('click',function(e){if(e.target.closest('a[href^="#t-"]'))clicked=true});
+$('#rx').onclick=close;$('.pn .prev').onclick=function(){step(-1)};$('.pn .next').onclick=function(){step(1)};
+dlg.addEventListener('cancel',function(e){e.preventDefault();close()});
+dlg.addEventListener('click',function(e){if(e.target===dlg)close()});
+addEventListener('hashchange',route);route();
+// 電話、時間、地區、LINE 跟編輯後台發布的一樣
+fetch('data/site.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(s){
+  var c=JSON.parse(s.keys.jemu_all_v3).contact||{},l=JSON.parse(s.keys.jemu_social_v1||'{}').line||'';
+  ['phone','hours','area'].forEach(function(k){if(c[k])all('[data-t="'+k+'"]').forEach(function(e){e.textContent=c[k]})});
+  if(c.phone)all('a[href^="tel:"]').forEach(function(a){a.href='tel:'+c.phone.replace(/[^\d+]/g,'')});
+  if(/^https:\/\//.test(l)&&!/line\.me\/ti\/p\/bubust$/.test(l))all('a[data-line]').forEach(function(a){a.href=l});
+}).catch(function(){});
+})();
 </script>
 </body>
 </html>
