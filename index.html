@@ -394,7 +394,7 @@ all('#sit button').forEach(function(b){b.onclick=function(){all('#sit button').f
 /* 詢問表單 */
 $('#f').addEventListener('submit',function(e){
   e.preventDefault();var f=e.target,b=f.querySelector('button'),o=$('#fo');f._subject.value='【網站詢問】'+$('#fn').value.trim()+' '+$('#ft').value.trim();b.disabled=true;b.textContent='傳送中…';o.textContent='';
-  fetch(FORM,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;f.reset();o.className='ok';o.textContent='已經送出，我們會打電話跟您聯絡。'})
+  fetch(FORM,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;f.reset();o.className='ok';o.textContent='已經送出，我們會打電話跟您聯絡。急的話請直接加 LINE 或打電話。'})
   .catch(function(){o.className='no';o.textContent='沒有送出成功，請直接打電話或加 LINE。'}).then(function(){b.disabled=false;b.textContent='送出';o.scrollIntoView({block:'center',behavior:'instant'})});
 });
 
