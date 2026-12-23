@@ -218,6 +218,7 @@ dialog::backdrop{background:rgba(20,16,14,.72)}
 #rail img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;min-height:0}
 .zt{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:4px 18px}.zt button{min-height:48px;padding:8px 0 8px 20px;font-weight:700}
 #zp,#zn{position:absolute;top:50%;translate:0 -50%;width:56px;height:72px;font-size:44px;line-height:1;text-align:center;background:rgba(18,15,13,.6);display:none}#zp{left:0}#zn{right:0}#zp:disabled,#zn:disabled{opacity:.25}
+#fo:not(:empty){margin-top:14px;padding:14px 16px;background:#fff;color:var(--ink);font-weight:700;font-size:18px}#fo.no{background:var(--brick);color:#fff}
 .end .copy{display:flex;justify-content:space-between;align-items:center;margin-top:34px;font-size:14.5px;color:#a8a09a}.copy a{padding:10px 0 10px 24px}
 @media(min-width:760px){.end .copy{display:flex}.copy a{padding-right:0}#zp,#zn{display:block}.ph{grid-template-columns:repeat(3,1fr)}.ph button:first-child:nth-last-child(odd){grid-column:auto;aspect-ratio:4/5}.ph button{aspect-ratio:4/5}}
 </style>
@@ -262,7 +263,7 @@ dialog::backdrop{background:rgba(20,16,14,.72)}
 
 <section class="band end" id="contact"><div class="w"><div><h2 data-t="end_h">先聊聊您家的狀況</h2><p class="lead" data-t="end_p">傳幾張現在的照片，告訴我們地點、大概坪數和想改哪裡，再約時間到現場丈量。</p><a class="go" data-line href="https://line.me/ti/p/~bubust" target="_blank" rel="noopener">加 LINE 約丈量</a></div>
 <div><dl><dt>電話</dt><dd><a href="tel:0911940368" data-t="phone">0911 940 368</a></dd><dt>時間</dt><dd data-t="hours">週一至週六　08:00 – 18:00</dd><dt>地區</dt><dd data-t="area">台南市・高雄市</dd><dt>粉絲專頁</dt><dd><a id="fb" href="https://www.facebook.com/profile.php?id=100064249290219" target="_blank" rel="noopener">Facebook</a></dd><dt>公司</dt><dd>紅豆國際有限公司</dd><dt>統編</dt><dd>00194396</dd><dt>負責人</dt><dd>陳庚溥</dd></dl>
-<details><summary>不方便用 LINE？留資料給我們</summary><form id="f" method="POST" action="https://formspree.io/f/xjgjkbnw"><label for="fn">怎麼稱呼<input id="fn" name="姓名" autocomplete="name" required></label><label for="ft">電話<input id="ft" name="電話" type="tel" autocomplete="tel" required></label><label for="fm">想翻修的地方<textarea id="fm" name="詳細說明" rows="3"></textarea></label><button>送出</button><p id="fo" role="status"></p></form></details></div></div>
+<details><summary>不方便用 LINE？留資料給我們</summary><form id="f" method="POST" action="https://formspree.io/f/xjgjkbnw"><input type="hidden" name="_subject" value="【積木磚頭網站】有客人留資料"><label for="fn">怎麼稱呼<input id="fn" name="姓名" autocomplete="name" required></label><label for="ft">電話<input id="ft" name="電話" type="tel" autocomplete="tel" required></label><label for="fm">想翻修的地方<textarea id="fm" name="詳細說明" rows="3"></textarea></label><button>送出</button><p id="fo" role="status"></p></form></details></div></div>
 <div class="w copy"><span>© 積木磚頭 JEMU BRICKHEAD</span><a href="edit.html" rel="nofollow" aria-label="網站管理" title="網站管理">⚙</a></div></section>
 
 <div class="bar"><a href="tel:0911940368">打電話</a><a class="" data-line href="https://line.me/ti/p/~bubust" target="_blank" rel="noopener">LINE 約丈量</a></div>
@@ -392,9 +393,9 @@ all('#sit button').forEach(function(b){b.onclick=function(){all('#sit button').f
 
 /* 詢問表單 */
 $('#f').addEventListener('submit',function(e){
-  e.preventDefault();var f=e.target,b=f.querySelector('button'),o=$('#fo');b.disabled=true;b.textContent='傳送中…';o.textContent='';
-  fetch(FORM,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;f.reset();o.textContent='收到了，我們會跟您聯絡。'})
-  .catch(function(){o.textContent='沒有送出成功，請直接打電話或加 LINE。'}).then(function(){b.disabled=false;b.textContent='送出'});
+  e.preventDefault();var f=e.target,b=f.querySelector('button'),o=$('#fo');f._subject.value='【網站詢問】'+$('#fn').value.trim()+' '+$('#ft').value.trim();b.disabled=true;b.textContent='傳送中…';o.textContent='';
+  fetch(FORM,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;f.reset();o.className='ok';o.textContent='已經送出，我們會打電話跟您聯絡。'})
+  .catch(function(){o.className='no';o.textContent='沒有送出成功，請直接打電話或加 LINE。'}).then(function(){b.disabled=false;b.textContent='送出';o.scrollIntoView({block:'center',behavior:'instant'})});
 });
 
 /* 線上資料（編輯頁發布後會更新 data/site.json） */
