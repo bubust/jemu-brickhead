@@ -50,7 +50,7 @@ h1,h2,h3{text-wrap:balance}p,.t span,.ask span,.sit button,.four span{text-wrap:
 .top .r{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:3px}
 .logo{font-weight:900;font-size:21px;white-space:nowrap}
 .logo i{font-style:normal;color:var(--brick)}
-.tel{font-weight:700;font-size:16px;white-space:nowrap;padding:8px 0}
+.tocontact{font-weight:700;font-size:16px;white-space:nowrap;padding:8px 0;color:var(--brick)}.tocontact:hover{text-decoration:underline;text-underline-offset:5px}
 .tabs{display:flex;justify-content:space-between;gap:2px;overflow-x:auto;scrollbar-width:none}
 .tabs a{padding:8px 2px 10px;white-space:nowrap;font-weight:500;font-size:16px;border-bottom:3px solid transparent}
 .tabs a:hover{border-color:var(--brick)}
@@ -182,7 +182,7 @@ dialog::backdrop{background:rgba(20,16,14,.72)}
  .allp{display:flex}.pick{margin-inline:0;padding:0}
  body{padding-bottom:0}.bar{display:none}
  .w{padding-inline:32px}
- .top>.w{display:flex;align-items:center;gap:36px}.top .r{flex:1;padding:12px 0}.tabs{gap:28px;overflow:visible}.tabs a{font-size:17px;padding:14px 0 11px}
+ .top>.w{display:flex;align-items:center;gap:36px}.top .r{display:contents}.logo{margin-right:auto;padding:12px 0}.tocontact{order:9;font-size:17px;padding:14px 0}.tabs{gap:28px;overflow:visible}.tabs a{font-size:17px;padding:14px 0 11px}
  .hero1 .txt{padding-block:34px 24px;display:flex;justify-content:space-between;align-items:end;gap:40px}
  .hero1 .txt p{font-size:18px;max-width:22em}
  .hero1 .cta{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:center;margin-top:26px}.hero1 .facts{margin:0}.facts b{font-size:24px}.facts{grid-template-columns:repeat(3,auto)}.facts div{font-size:16px;padding-inline:20px;white-space:nowrap}
@@ -225,7 +225,7 @@ dialog::backdrop{background:rgba(20,16,14,.72)}
 </head>
 <body>
 
-<header class="top"><div class="w"><div class="r"><a class="logo" href="#">積木<i>磚頭</i></a><a class="tel" href="tel:0911940368" data-t="phone">0911 940 368</a></div>
+<header class="top"><div class="w"><div class="r"><a class="logo" href="#">積木<i>磚頭</i></a><a class="tocontact" href="#contact">聯絡我們</a></div>
 <nav class="tabs" aria-label="主要分類"><a href="#old">老屋翻修</a><a href="#kitchen">廚具</a><a href="#bath">浴室</a><a href="#cases">案例</a><a href="guide.html">翻修教學</a></nav></div></header>
 
 <main id="home">
